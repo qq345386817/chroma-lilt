@@ -3,61 +3,133 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="了解 ChromaLilt 的 Hold to Bloom、智能边缘画笔、Color Journal 和图片导出。">
+  <meta name="description" content="了解 ChromaLilt 的長按綻色、智慧邊緣畫筆、SVG/PNG/JPG 匯入、畫紙肌理、白噪音、小工具、iCloud 同步與 MP4/GIF 縮時匯出。">
   <meta name="robots" content="index,follow">
-  <meta property="og:title" content="ChromaLilt 帮助">
-  <meta property="og:description" content="了解 ChromaLilt 的 Hold to Bloom、智能边缘画笔、Color Journal 和图片导出。">
+  <meta name="apple-itunes-app" content="app-id=6775740156">
+  <meta property="og:title" content="ChromaLilt 使用說明">
+  <meta property="og:description" content="了解 ChromaLilt 的長按綻色、智慧邊緣畫筆、SVG/PNG/JPG 匯入、畫紙肌理、白噪音、小工具、iCloud 同步與 MP4/GIF 縮時匯出。">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://chroma-lilt.luopeike.com/zh-Hant/help.html">
-  <meta property="og:image" content="https://chroma-lilt.luopeike.com/images/app-icon.png">
+  <meta property="og:url" content="https://chroma-lilt.luopeike.com/zh-Hant/help">
+  <meta property="og:image" content="https://chroma-lilt.luopeike.com/images/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://chroma-lilt.luopeike.com/images/app-icon.png">
-  <link rel="canonical" href="https://chroma-lilt.luopeike.com/zh-Hant/help.html">
-  <link rel="alternate" hreflang="en" href="https://chroma-lilt.luopeike.com/en-US/help.html">
-  <link rel="alternate" hreflang="zh-Hans" href="https://chroma-lilt.luopeike.com/zh-Hans/help.html">
-  <link rel="alternate" hreflang="zh-Hant" href="https://chroma-lilt.luopeike.com/zh-Hant/help.html">
-  <link rel="alternate" hreflang="ja" href="https://chroma-lilt.luopeike.com/ja/help.html">
-  <link rel="alternate" hreflang="ko" href="https://chroma-lilt.luopeike.com/ko/help.html">
-  <link rel="alternate" hreflang="de" href="https://chroma-lilt.luopeike.com/de-DE/help.html">
-  <link rel="alternate" hreflang="fr" href="https://chroma-lilt.luopeike.com/fr-FR/help.html">
-  <link rel="alternate" hreflang="es" href="https://chroma-lilt.luopeike.com/es-ES/help.html">
-  <link rel="alternate" hreflang="x-default" href="https://chroma-lilt.luopeike.com/en-US/help.html">
-  <link rel="apple-touch-icon" sizes="180x180" href="../favicon/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="../favicon/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="../favicon/favicon-16x16.png">
-  <link rel="manifest" href="../favicon/site.webmanifest">
-  <meta name="theme-color" content="#E85F86">
-  <link rel="stylesheet" href="../style/base.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://chroma-lilt.luopeike.com/#organization","name":"ChromaLilt","url":"https://chroma-lilt.luopeike.com","logo":"https://chroma-lilt.luopeike.com/images/app-icon.png"},{"@type":"WebSite","@id":"https://chroma-lilt.luopeike.com/#website","name":"ChromaLilt","url":"https://chroma-lilt.luopeike.com","publisher":{"@id":"https://chroma-lilt.luopeike.com/#organization"},"inLanguage":"zh-Hant"},{"@type":"WebPage","@id":"https://chroma-lilt.luopeike.com/zh-Hant/help.html#webpage","url":"https://chroma-lilt.luopeike.com/zh-Hant/help.html","name":"ChromaLilt 帮助","description":"了解 ChromaLilt 的 Hold to Bloom、智能边缘画笔、Color Journal 和图片导出。","isPartOf":{"@id":"https://chroma-lilt.luopeike.com/#website"},"publisher":{"@id":"https://chroma-lilt.luopeike.com/#organization"},"inLanguage":"zh-Hant"}]}</script>
-  <title>ChromaLilt 帮助</title>
+  <meta name="twitter:image" content="https://chroma-lilt.luopeike.com/images/og-card.png">
+  <link rel="canonical" href="https://chroma-lilt.luopeike.com/zh-Hant/help">
+  <link rel="alternate" hreflang="en" href="https://chroma-lilt.luopeike.com/en-US/help">
+  <link rel="alternate" hreflang="zh-Hans" href="https://chroma-lilt.luopeike.com/zh-Hans/help">
+  <link rel="alternate" hreflang="zh-Hant" href="https://chroma-lilt.luopeike.com/zh-Hant/help">
+  <link rel="alternate" hreflang="ja" href="https://chroma-lilt.luopeike.com/ja/help">
+  <link rel="alternate" hreflang="ko" href="https://chroma-lilt.luopeike.com/ko/help">
+  <link rel="alternate" hreflang="de" href="https://chroma-lilt.luopeike.com/de-DE/help">
+  <link rel="alternate" hreflang="fr" href="https://chroma-lilt.luopeike.com/fr-FR/help">
+  <link rel="alternate" hreflang="es" href="https://chroma-lilt.luopeike.com/es-ES/help">
+  <link rel="alternate" hreflang="x-default" href="https://chroma-lilt.luopeike.com/en-US/help">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FAF7F2">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111013">
+  <link rel="stylesheet" href="/style/base.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://chroma-lilt.luopeike.com/#organization","name":"ChromaLilt","url":"https://chroma-lilt.luopeike.com/","logo":"https://chroma-lilt.luopeike.com/images/app-icon.png","email":"cameoshell09@gmail.com"},{"@type":"WebSite","@id":"https://chroma-lilt.luopeike.com/#website","name":"ChromaLilt","url":"https://chroma-lilt.luopeike.com/","publisher":{"@id":"https://chroma-lilt.luopeike.com/#organization"},"inLanguage":"zh-Hant"},{"@type":"WebPage","@id":"https://chroma-lilt.luopeike.com/zh-Hant/help#webpage","url":"https://chroma-lilt.luopeike.com/zh-Hant/help","name":"ChromaLilt 使用說明","description":"了解 ChromaLilt 的長按綻色、智慧邊緣畫筆、SVG/PNG/JPG 匯入、畫紙肌理、白噪音、小工具、iCloud 同步與 MP4/GIF 縮時匯出。","dateModified":"2026-12-21","isPartOf":{"@id":"https://chroma-lilt.luopeike.com/#website"},"publisher":{"@id":"https://chroma-lilt.luopeike.com/#organization"},"inLanguage":"zh-Hant"},{"@type":"BreadcrumbList","@id":"https://chroma-lilt.luopeike.com/zh-Hant/help#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首頁","item":"https://chroma-lilt.luopeike.com/zh-Hant/"},{"@type":"ListItem","position":2,"name":"ChromaLilt 使用說明","item":"https://chroma-lilt.luopeike.com/zh-Hant/help"}]}]}</script>
+  <title>ChromaLilt 使用說明</title>
 </head>
 <body>
-  <div class="page">
-    <div class="container">
-      <header class="topbar">
-  <a class="brand" href="../zh-Hant/index.html" aria-label="ChromaLilt home">
-    <img src="../favicon/apple-touch-icon.png" alt="">
-    <span>ChromaLilt</span>
-  </a>
-  <nav class="nav" aria-label="Primary">
-    <a href="../zh-Hant/index.html">首頁</a>
-    <a href="../zh-Hant/help.html">說明</a>
-    <a href="../zh-Hant/support.html">支援</a>
-    <a href="../zh-Hant/privacy-policy.html">隱私</a>
-    <label class="language-switch"><span>語言</span><select aria-label="語言" onchange="if (this.value) window.location.href=this.value"><option value="../en-US/help.html">English</option><option value="../zh-Hans/help.html">简体中文</option><option value="../zh-Hant/help.html" selected>繁體中文</option><option value="../ja/help.html">日本語</option><option value="../ko/help.html">한국어</option><option value="../de-DE/help.html">Deutsch</option><option value="../fr-FR/help.html">Français</option><option value="../es-ES/help.html">Español</option></select></label>
-  </nav>
-</header>
-      <main class="content-page">
-  <section class="section">
-    <p class="kicker">說明</p>
-    <h1>ChromaLilt 帮助</h1>
-    <p class="lead">ChromaLilt 专注于缓慢、本地、低压力的涂色体验。从 Gallery 选择作品和情绪色盘，然后用绽色或画笔上色。</p>
-  </section>
-  <section class="section"><div class="feature-grid two"><article class="feature"><strong>开始一页</strong><p>打开 Gallery，选择 Daily Bloom 或任意初始作品。</p></article><article class="feature"><strong>Hold to Bloom</strong><p>在区域内长按，让颜料柔和扩散。</p></article><article class="feature"><strong>使用画笔</strong><p>切换 Brush，在当前形状内绘制被裁切的柔和笔触。</p></article><article class="feature"><strong>完成和导出</strong><p>标记完成后保存到 Color Journal，也可以导出图片分享。</p></article></div></section>
-  <section class="section split"><div><h2>前往 App Store 下載</h2><p>ChromaLilt 是一款放鬆塗色 App，支援長按綻色、智慧邊緣畫筆、本機進度保存和安靜的色彩日記。</p></div><a class="button primary" href="https://apps.apple.com/app/id6775740156"><img class="store-icon" src="../images/app-store-icon.svg" alt="">前往 App Store 下載</a></section>
-</main>
-      <footer class="footer">ChromaLilt - 會綻放的安靜塗色。</footer>
+  <header class="cl-header" data-scrolled="false" data-open="false">
+  <div class="cl-header-inner">
+    <a class="cl-brand" href="/zh-Hant/">
+      <picture class="cl-icon-picture"><source srcset="/images/app-icon-dark.png" media="(prefers-color-scheme: dark)"><img src="/images/app-icon.png" alt="ChromaLilt"></picture>
+      <span>ChromaLilt</span>
+    </a>
+    <nav class="cl-nav" aria-label="Primary">
+        <a href="/zh-Hant/">首頁</a>
+        <a href="/zh-Hant/help" aria-current="page">說明</a>
+        <a href="/zh-Hant/support">支援</a>
+        <a href="/zh-Hant/privacy-policy">隱私</a>
+    </nav>
+    <div class="cl-header-actions">
+      <label class="cl-lang">
+        <span class="sr-only">語言</span>
+        <select aria-label="語言" onchange="if (this.value) window.location.href=this.value"><option value="/en-US/help">English</option><option value="/zh-Hans/help">简体中文</option><option value="/zh-Hant/help" selected>繁體中文</option><option value="/ja/help">日本語</option><option value="/ko/help">한국어</option><option value="/de-DE/help">Deutsch</option><option value="/fr-FR/help">Français</option><option value="/es-ES/help">Español</option></select>
+      </label>
+      <a class="cl-header-cta" href="https://apps.apple.com/app/id6775740156">
+        <img class="cl-store-icon" src="/images/app-store-icon.svg" alt="App Store">
+        <span>下載 App</span>
+      </a>
+      <button class="cl-menu-btn" type="button" aria-label="Menu" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path d="M2.5 5.25H15.5M2.5 9H15.5M2.5 12.75H15.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </button>
     </div>
   </div>
+  <nav class="cl-mobile-drawer" aria-label="Mobile navigation">
+        <a href="/zh-Hant/">首頁</a>
+        <a href="/zh-Hant/help" aria-current="page">說明</a>
+        <a href="/zh-Hant/support">支援</a>
+        <a href="/zh-Hant/privacy-policy">隱私</a>
+    <a href="/zh-Hant/support">支援</a>
+    <a href="/zh-Hant/privacy-policy">隱私</a>
+  </nav>
+</header>
+  <main class="cl-subpage">
+  <div class="cl-subpage-inner">
+    <div class="cl-subpage-hero">
+      <p class="cl-eyebrow">說明</p>
+      <h1>ChromaLilt 使用說明</h1>
+      <p class="cl-section-lede">ChromaLilt 專注於緩慢、本機、低壓力的著色體驗。從畫冊挑選作品或匯入線稿，選一套情緒色盤，用綻色或畫筆開始著色。</p>
+    </div>
+    <div class="cl-subpage-grid">
+      <article class="cl-subpage-card">
+          <h3>1. 挑選或匯入一頁</h3>
+          <p>在畫廊瀏覽 7 大主題共 28 張內建作品，或匯入你自己的 SVG、PNG、JPG 線稿並即時調節淨化效果。</p>
+        </article><article class="cl-subpage-card">
+          <h3>2. 長按綻色 Hold to Bloom</h3>
+          <p>在封閉區域內按住，看水彩顏料從指尖柔和擴散，鬆手即定格理想層次。</p>
+        </article><article class="cl-subpage-card">
+          <h3>3. 智慧邊緣畫筆與工作室設定</h3>
+          <p>切換到畫筆模式自由疊色，可開啟 Apple Pencil 防誤觸與未塗高亮，切換 4 種畫紙肌理及細雨/暖調/溪流環境音。</p>
+        </article><article class="cl-subpage-card">
+          <h3>4. 日記、小工具與 MP4/GIF 匯出</h3>
+          <p>透過桌面小工具記錄 7 日打卡儀式，儲存至色彩日記，匯出畫框/純淨/透明 PNG、MP4 縮時影片、GIF 動圖或網頁重播連結。</p>
+        </article>
+    </div>
+    <div class="cl-subpage-card" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin-top:28px">
+      <div>
+        <h2>前往 App Store 下載</h2>
+        <p>在封閉線稿內長按綻放柔和色彩，支援匯入 SVG/PNG/JPG、4 種畫紙肌理、細雨白噪音、桌面小工具、選用私有 iCloud 同步及匯出 MP4/GIF 縮時動畫。</p>
+      </div>
+      <a class="cl-btn cl-btn--primary" href="https://apps.apple.com/app/id6775740156">
+        <img class="cl-store-icon" src="/images/app-store-icon.svg" alt="App Store">
+        前往 App Store 下載
+      </a>
+    </div>
+  </div>
+</main>
+  <footer class="cl-footer">
+  <div class="cl-footer-inner">
+    <div class="cl-footer-brand">
+      <a class="cl-brand" href="/zh-Hant/">
+        <picture class="cl-icon-picture"><source srcset="/images/app-icon-dark.png" media="(prefers-color-scheme: dark)"><img src="/images/app-icon.png" alt="ChromaLilt"></picture>
+        <span>ChromaLilt</span>
+      </a>
+      <p>ChromaLilt — 會綻放的安靜著色。</p>
+    </div>
+    <nav class="cl-footer-links" aria-label="Footer">
+      <a href="/zh-Hant/">首頁</a>
+      <a href="/zh-Hant/help">說明</a>
+      <a href="/zh-Hant/support">支援</a>
+      <a href="/zh-Hant/privacy-policy">隱私</a>
+      <a href="https://apps.apple.com/app/id6775740156">App Store</a>
+    </nav>
+  </div>
+  <div class="cl-footer-locales">
+    <span>© 2026 ChromaLilt</span>
+    <div class="cl-locale-list"><a href="/en-US/help">English</a><a href="/zh-Hans/help">简体中文</a><a href="/zh-Hant/help" aria-current="true">繁體中文</a><a href="/ja/help">日本語</a><a href="/ko/help">한국어</a><a href="/de-DE/help">Deutsch</a><a href="/fr-FR/help">Français</a><a href="/es-ES/help">Español</a></div>
+  </div>
+</footer>
+  <script src="/js/site.js" defer></script>
 </body>
 </html>

@@ -3,91 +3,590 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ChromaLilt est une application de coloriage apaisante avec Hold to Bloom, pinceau à bords intelligents, progression locale et Color Journal.">
+  <meta name="description" content="Maintenez pour faire éclore l’aquarelle, importez vos SVG/PNG/JPG, écoutez la pluie douce, synchronisez via iCloud et exportez en MP4/GIF.">
   <meta name="robots" content="index,follow">
-  <meta property="og:title" content="ChromaLilt | Coloriage calme">
-  <meta property="og:description" content="ChromaLilt est une application de coloriage apaisante avec Hold to Bloom, pinceau à bords intelligents, progression locale et Color Journal.">
+  <meta name="apple-itunes-app" content="app-id=6775740156">
+  <meta property="og:title" content="ChromaLilt: Coloriage &amp; Dessin — Livre Aquarelle &amp; Art Calme SVG">
+  <meta property="og:description" content="Maintenez pour faire éclore l’aquarelle, importez vos SVG/PNG/JPG, écoutez la pluie douce, synchronisez via iCloud et exportez en MP4/GIF.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://chroma-lilt.luopeike.com/fr-FR/index.html">
-  <meta property="og:image" content="https://chroma-lilt.luopeike.com/images/app-icon.png">
+  <meta property="og:url" content="https://chroma-lilt.luopeike.com/fr-FR/">
+  <meta property="og:image" content="https://chroma-lilt.luopeike.com/images/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://chroma-lilt.luopeike.com/images/app-icon.png">
-  <link rel="canonical" href="https://chroma-lilt.luopeike.com/fr-FR/index.html">
-  <link rel="alternate" hreflang="en" href="https://chroma-lilt.luopeike.com/en-US/index.html">
-  <link rel="alternate" hreflang="zh-Hans" href="https://chroma-lilt.luopeike.com/zh-Hans/index.html">
-  <link rel="alternate" hreflang="zh-Hant" href="https://chroma-lilt.luopeike.com/zh-Hant/index.html">
-  <link rel="alternate" hreflang="ja" href="https://chroma-lilt.luopeike.com/ja/index.html">
-  <link rel="alternate" hreflang="ko" href="https://chroma-lilt.luopeike.com/ko/index.html">
-  <link rel="alternate" hreflang="de" href="https://chroma-lilt.luopeike.com/de-DE/index.html">
-  <link rel="alternate" hreflang="fr" href="https://chroma-lilt.luopeike.com/fr-FR/index.html">
-  <link rel="alternate" hreflang="es" href="https://chroma-lilt.luopeike.com/es-ES/index.html">
-  <link rel="alternate" hreflang="x-default" href="https://chroma-lilt.luopeike.com/en-US/index.html">
-  <link rel="apple-touch-icon" sizes="180x180" href="../favicon/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="../favicon/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="../favicon/favicon-16x16.png">
-  <link rel="manifest" href="../favicon/site.webmanifest">
-  <meta name="theme-color" content="#E85F86">
-  <link rel="stylesheet" href="../style/base.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://chroma-lilt.luopeike.com/#organization","name":"ChromaLilt","url":"https://chroma-lilt.luopeike.com","logo":"https://chroma-lilt.luopeike.com/images/app-icon.png"},{"@type":"WebSite","@id":"https://chroma-lilt.luopeike.com/#website","name":"ChromaLilt","url":"https://chroma-lilt.luopeike.com","publisher":{"@id":"https://chroma-lilt.luopeike.com/#organization"},"inLanguage":"fr-FR"},{"@type":"WebPage","@id":"https://chroma-lilt.luopeike.com/fr-FR/index.html#webpage","url":"https://chroma-lilt.luopeike.com/fr-FR/index.html","name":"ChromaLilt | Coloriage calme","description":"ChromaLilt est une application de coloriage apaisante avec Hold to Bloom, pinceau à bords intelligents, progression locale et Color Journal.","isPartOf":{"@id":"https://chroma-lilt.luopeike.com/#website"},"publisher":{"@id":"https://chroma-lilt.luopeike.com/#organization"},"inLanguage":"fr-FR"},{"@type":"SoftwareApplication","@id":"https://chroma-lilt.luopeike.com/#app","name":"ChromaLilt","applicationCategory":"LifestyleApplication","operatingSystem":"iOS, iPadOS","url":"https://chroma-lilt.luopeike.com","downloadUrl":"https://apps.apple.com/app/id6775740156","image":"https://chroma-lilt.luopeike.com/images/app-icon.png","description":"ChromaLilt est une application de coloriage apaisante avec Hold to Bloom, pinceau à bords intelligents, progression locale et Color Journal.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
-  <title>ChromaLilt | Coloriage calme</title>
+  <meta name="twitter:image" content="https://chroma-lilt.luopeike.com/images/og-card.png">
+  <link rel="canonical" href="https://chroma-lilt.luopeike.com/fr-FR/">
+  <link rel="alternate" hreflang="en" href="https://chroma-lilt.luopeike.com/en-US/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://chroma-lilt.luopeike.com/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://chroma-lilt.luopeike.com/zh-Hant/">
+  <link rel="alternate" hreflang="ja" href="https://chroma-lilt.luopeike.com/ja/">
+  <link rel="alternate" hreflang="ko" href="https://chroma-lilt.luopeike.com/ko/">
+  <link rel="alternate" hreflang="de" href="https://chroma-lilt.luopeike.com/de-DE/">
+  <link rel="alternate" hreflang="fr" href="https://chroma-lilt.luopeike.com/fr-FR/">
+  <link rel="alternate" hreflang="es" href="https://chroma-lilt.luopeike.com/es-ES/">
+  <link rel="alternate" hreflang="x-default" href="https://chroma-lilt.luopeike.com/en-US/">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FAF7F2">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111013">
+  <link rel="stylesheet" href="/style/base.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://chroma-lilt.luopeike.com/#organization","name":"ChromaLilt","url":"https://chroma-lilt.luopeike.com/","logo":"https://chroma-lilt.luopeike.com/images/app-icon.png","email":"cameoshell09@gmail.com"},{"@type":"WebSite","@id":"https://chroma-lilt.luopeike.com/#website","name":"ChromaLilt","url":"https://chroma-lilt.luopeike.com/","publisher":{"@id":"https://chroma-lilt.luopeike.com/#organization"},"inLanguage":"fr-FR"},{"@type":"WebPage","@id":"https://chroma-lilt.luopeike.com/fr-FR/#webpage","url":"https://chroma-lilt.luopeike.com/fr-FR/","name":"ChromaLilt: Coloriage & Dessin — Livre Aquarelle & Art Calme SVG","description":"Maintenez pour faire éclore l’aquarelle, importez vos SVG/PNG/JPG, écoutez la pluie douce, synchronisez via iCloud et exportez en MP4/GIF.","dateModified":"2026-12-21","isPartOf":{"@id":"https://chroma-lilt.luopeike.com/#website"},"publisher":{"@id":"https://chroma-lilt.luopeike.com/#organization"},"inLanguage":"fr-FR"},{"@type":"SoftwareApplication","@id":"https://chroma-lilt.luopeike.com/#app","name":"ChromaLilt","alternateName":"ChromaLilt: Coloriage & Dessin","applicationCategory":"DesignApplication","operatingSystem":"iOS, iPadOS, macOS, visionOS","softwareVersion":"1.0.0","url":"https://chroma-lilt.luopeike.com/fr-FR/","downloadUrl":"https://apps.apple.com/app/id6775740156","installUrl":"https://apps.apple.com/app/id6775740156","image":"https://chroma-lilt.luopeike.com/images/app-icon.png","screenshot":"https://chroma-lilt.luopeike.com/images/og-card.png","description":"Maintenez pour faire éclore l’aquarelle, importez vos SVG/PNG/JPG, écoutez la pluie douce, synchronisez via iCloud et exportez en MP4/GIF.","inLanguage":["en-US","zh-Hans","zh-Hant","ja","ko","de-DE","fr-FR","es-ES"],"featureList":["Color Journal, MP4/GIF et PNG encadrés","4 textures de papier & ambiance sonore intégrée","Rituel Today’s Bloom 7 jours & widgets","Confidentialité locale & synchro iCloud privée","Mode Apple Pencil, zoom & repère de zones","Papier clair & sombre adaptatif"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"FAQPage","@id":"https://chroma-lilt.luopeike.com/fr-FR/#faq","mainEntity":[{"@type":"Question","name":"En quoi Hold to Bloom diffère-t-il d’un remplissage classique ?","acceptedAnswer":{"@type":"Answer","text":"Le remplissage classique pose un aplat instantané. Hold to Bloom fait grandir une aquarelle radiale depuis votre doigt : un appui bref crée une touche légère, un appui long diffuse une profondeur organique dans les contours."}},{"@type":"Question","name":"Puis-je importer mes propres dessins ou croquis ?","acceptedAnswer":{"@type":"Answer","text":"Oui. ChromaLilt importe les fichiers SVG, PNG et JPG directement depuis votre appareil, avec un aperçu comparatif en direct et des réglages d’épaisseur et de nettoyage du fond."}},{"@type":"Question","name":"Comment fonctionnent les exports MP4/GIF, PNG et liens replay ?","acceptedAnswer":{"@type":"Answer","text":"Ouvrez une œuvre dans le Color Journal pour exporter une carte encadrée, une impression nette, un PNG transparent, un timelapse MP4, un GIF animé ou un lien web replay."}},{"@type":"Question","name":"Inclut-elle des textures de papier, sons d’ambiance et outils Apple Pencil ?","acceptedAnswer":{"@type":"Answer","text":"Oui. 4 textures (Warm Wove, Cold Press, Linen, Smooth), 3 ambiances (pluie douce, bourdon chaud, ruisseau), mode Apple Pencil Only, loupe pipette et repère de zones vides."}},{"@type":"Question","name":"Faut-il un compte et comment fonctionne iCloud Sync ?","acceptedAnswer":{"@type":"Answer","text":"Aucun compte n’est requis, sans pub ni suivi. Tout fonctionne hors ligne. Si iCloud Sync est activé, vos données restent dans votre compte CloudKit privé Apple."}},{"@type":"Question","name":"Quels appareils Apple et widgets sont pris en charge ?","acceptedAnswer":{"@type":"Answer","text":"ChromaLilt est native en SwiftUI pour iPhone, iPad, Mac et Apple Vision Pro, avec les widgets Today’s Bloom et Weekly Blooms."}}]}]}</script>
+  <title>ChromaLilt: Coloriage &amp; Dessin — Livre Aquarelle &amp; Art Calme SVG</title>
 </head>
 <body>
-  <div class="page">
-    <div class="container">
-      <header class="topbar">
-  <a class="brand" href="../fr-FR/index.html" aria-label="ChromaLilt home">
-    <img src="../favicon/apple-touch-icon.png" alt="">
-    <span>ChromaLilt</span>
-  </a>
-  <nav class="nav" aria-label="Primary">
-    <a href="../fr-FR/index.html">Accueil</a>
-    <a href="../fr-FR/help.html">Aide</a>
-    <a href="../fr-FR/support.html">Assistance</a>
-    <a href="../fr-FR/privacy-policy.html">Confidentialité</a>
-    <label class="language-switch"><span>Langue</span><select aria-label="Langue" onchange="if (this.value) window.location.href=this.value"><option value="../en-US/index.html">English</option><option value="../zh-Hans/index.html">简体中文</option><option value="../zh-Hant/index.html">繁體中文</option><option value="../ja/index.html">日本語</option><option value="../ko/index.html">한국어</option><option value="../de-DE/index.html">Deutsch</option><option value="../fr-FR/index.html" selected>Français</option><option value="../es-ES/index.html">Español</option></select></label>
-  </nav>
-</header>
-      <main>
-  <section class="hero">
-    <div class="hero-copy">
-      <p class="kicker">Application de coloriage calme pour iPhone et iPad</p>
-      <h1>ChromaLilt</h1>
-      <p class="lead">Appuyez dans une zone de dessin pour faire éclore la couleur. Le pinceau reste dans les contours pour des traits doux et propres.</p>
-      <div class="actions"><a class="button primary" href="https://apps.apple.com/app/id6775740156"><img class="store-icon" src="../images/app-store-icon.svg" alt="">Télécharger sur l&#x27;App Store</a><a class="button" href="help.html">Aide</a></div>
-    </div>
-    <div class="product-panel" aria-label="ChromaLilt coloring preview">
-      <div class="phone-preview">
-        <div class="phone-top"></div>
-        <div class="canvas-card">
-          <div class="sun"></div>
-          <div class="flower flower-a"></div>
-          <div class="flower flower-b"></div>
-          <div class="flower flower-c"></div>
-        </div>
-        <div class="tool-pills"><span>Hold to Bloom</span><span>Smart Edge Brush</span></div>
-      </div>
-      <div class="panel-stats"><span>Hold to Bloom</span><span>Smart Edge Brush</span><span>Color Journal</span></div>
-    </div>
-  </section>
-  <section class="section">
-    <h2>Designed for short, mindful coloring sessions</h2>
-    <div class="feature-grid">
-      <article class="feature"><strong>Bloom with pressure</strong><p>Long-press a region to grow a soft watercolor bloom without leaving the line art.</p></article>
-      <article class="feature"><strong>Brush inside edges</strong><p>The smart brush keeps soft strokes clipped to the active shape so pages stay tidy.</p></article>
-      <article class="feature"><strong>Save every page</strong><p>Progress is stored locally, finished works appear in the journal, and exports can be shared as images.</p></article>
-    </div>
-  </section>
-  <section class="section split">
-    <div><h2>Starter artwork included</h2><p>Begin with tiny worlds, flowers, cozy room details, and mindful pattern pages. Each artwork is structured for ChromaLilt&#x27;s bloom and brush tools.</p></div>
-    <a class="button primary" href="https://apps.apple.com/app/id6775740156"><img class="store-icon" src="../images/app-store-icon.svg" alt="">Télécharger sur l&#x27;App Store</a>
-  </section>
-  <section class="section split">
-    <div><h2>Need help?</h2><p>Learn the core gestures, export flow, and privacy model before your first coloring session.</p></div>
-    <a class="button compact" href="help.html">Aide</a>
-  </section>
-</main>
-      <footer class="footer">ChromaLilt - le coloriage calme qui fleurit.</footer>
+  <header class="cl-header" data-scrolled="false" data-open="false">
+  <div class="cl-header-inner">
+    <a class="cl-brand" href="/fr-FR/">
+      <picture class="cl-icon-picture"><source srcset="/images/app-icon-dark.png" media="(prefers-color-scheme: dark)"><img src="/images/app-icon.png" alt="ChromaLilt"></picture>
+      <span>ChromaLilt</span>
+    </a>
+    <nav class="cl-nav" aria-label="Primary">
+        <a href="#try">Essayer</a>
+        <a href="#action">En action</a>
+        <a href="#moods">Ambiances</a>
+        <a href="#features">Fonctions</a>
+        <a href="#faq">FAQ</a>
+        <a href="/fr-FR/help">Aide</a>
+    </nav>
+    <div class="cl-header-actions">
+      <label class="cl-lang">
+        <span class="sr-only">Langue</span>
+        <select aria-label="Langue" onchange="if (this.value) window.location.href=this.value"><option value="/en-US/">English</option><option value="/zh-Hans/">简体中文</option><option value="/zh-Hant/">繁體中文</option><option value="/ja/">日本語</option><option value="/ko/">한국어</option><option value="/de-DE/">Deutsch</option><option value="/fr-FR/" selected>Français</option><option value="/es-ES/">Español</option></select>
+      </label>
+      <a class="cl-header-cta" href="https://apps.apple.com/app/id6775740156">
+        <img class="cl-store-icon" src="/images/app-store-icon.svg" alt="App Store">
+        <span>Télécharger</span>
+      </a>
+      <button class="cl-menu-btn" type="button" aria-label="Menu" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path d="M2.5 5.25H15.5M2.5 9H15.5M2.5 12.75H15.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </button>
     </div>
   </div>
+  <nav class="cl-mobile-drawer" aria-label="Mobile navigation">
+        <a href="#try">Essayer</a>
+        <a href="#action">En action</a>
+        <a href="#moods">Ambiances</a>
+        <a href="#features">Fonctions</a>
+        <a href="#faq">FAQ</a>
+        <a href="/fr-FR/help">Aide</a>
+    <a href="/fr-FR/support">Assistance</a>
+    <a href="/fr-FR/privacy-policy">Confidentialité</a>
+  </nav>
+</header>
+  <main id="main">
+  <!-- BEAT 1 + BEAT 2: Sticky Interactive Hero & Hold-to-Bloom Sandbox Duo -->
+  <div class="cl-duo">
+    <div class="cl-duo-bg" aria-hidden="true">
+      <div class="cl-duo-bg-pin">
+        <div class="cl-duo-glow cl-duo-glow--hero"></div>
+        <div class="cl-duo-glow cl-duo-glow--try"></div>
+      </div>
+    </div>
+
+    <div class="cl-duo-grid">
+      <section class="cl-hero">
+        <p class="cl-eyebrow cl-rise cl-out" style="--d:0;--i:0">
+          <span class="cl-eyebrow-dot" aria-hidden="true"></span>
+          iPhone, iPad, Mac &amp; Apple Vision Pro · Atelier de coloriage calme
+        </p>
+        <h1 class="cl-hero-title cl-rise cl-out" style="--d:1;--i:1">ChromaLilt</h1>
+        <p class="cl-hero-tagline cl-rise cl-out" style="--d:2;--i:2">
+          Appuyez dans une forme, regardez la couleur <em>éclore.<span class="cl-wave" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none"><path d="M0 10 Q 15 2, 30 10 T 60 10 T 90 10 T 120 10 T 150 10 T 180 10 T 210 10 T 240 10" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg></span></em>
+        </p>
+        <p class="cl-hero-sub cl-rise cl-out" style="--d:3;--i:3">Importez vos dessins SVG, PNG ou JPG ou choisissez parmi 28 pages structurées en 7 collections. Profitez de 4 textures de papier, de pluie douce et exportez vos timelapses MP4/GIF ou liens replay.</p>
+        <div class="cl-hero-actions cl-rise cl-out" style="--d:4;--i:4">
+          <a class="cl-btn cl-btn--primary" href="https://apps.apple.com/app/id6775740156">
+            <img class="cl-store-icon" src="/images/app-store-icon.svg" alt="App Store">
+            Télécharger sur l’App Store
+          </a>
+          <a class="cl-btn" href="#try">Essayer en direct ↓</a>
+        </div>
+        <div class="cl-hero-meta cl-rise cl-out" style="--d:5;--i:5">
+          <span>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5L6.2 11.7L13 4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            28 pages intégrées · 7 collections
+          </span>
+          <span>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5L6.2 11.7L13 4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Import SVG / PNG / JPG
+          </span>
+          <span>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5L6.2 11.7L13 4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Sans compte · Synchro iCloud optionnelle
+          </span>
+        </div>
+      </section>
+
+      <div class="cl-duo-stage">
+        <div class="cl-duo-pin">
+          <div class="cl-phone-wrap cl-rise-phone">
+            <div class="cl-phone-hint" id="cl-phone-hint">
+              <span class="cl-phone-hint-dot" aria-hidden="true"></span>
+              <span>Maintenez un pétale</span>
+            </div>
+            <div class="cl-phone">
+              <div class="cl-phone-screen">
+                <div class="cl-phone-statusbar" aria-hidden="true">
+                  <span>9:41</span>
+                  <div class="cl-phone-island"></div>
+                  <span>100%</span>
+                </div>
+                <div class="cl-phone-topbar">
+                  <div class="cl-phone-art-tabs" role="tablist" aria-label="Sample artworks">
+                    <button type="button" class="cl-art-chip is-active" data-sandbox-art="sample-bloom">First Bloom</button>
+                    <button type="button" class="cl-art-chip" data-sandbox-art="pocket-planet">Pocket Planet</button>
+                    <button type="button" class="cl-art-chip" data-sandbox-art="window-cat">Window Cat</button>
+                    <button type="button" class="cl-art-chip" data-sandbox-art="tea-corner">Tea Corner</button>
+                  </div>
+                  <span class="cl-phone-progress" id="cl-sandbox-progress">4/8 · 50%</span>
+                </div>
+                <div class="cl-canvas-stage">
+                  <canvas
+                    id="cl-hero-canvas"
+                    aria-label="Interactive ChromaLilt Hold to Bloom canvas"
+                    data-label-blooming="Hold to Bloom · Maintenez dans une forme"
+                    data-label-brushing="Pinceau intelligent · Reste dans les contours"
+                    data-label-replaying="Lecture du Bloom Replay"
+                  ></canvas>
+                  <div class="cl-canvas-badge" id="cl-sandbox-badge">
+                    <span class="cl-canvas-badge-dot" aria-hidden="true"></span>
+                    <span>Hold to Bloom · Maintenez dans une forme</span>
+                  </div>
+                </div>
+                <div class="cl-phone-tools">
+                  <div class="cl-mode-switch" role="group" aria-label="Coloring tool">
+                    <button type="button" class="cl-mode-btn is-active" data-sandbox-mode="bloom" aria-pressed="true">Bloom</button>
+                    <button type="button" class="cl-mode-btn" data-sandbox-mode="brush" aria-pressed="false">Pinceau</button>
+                  </div>
+                  <div class="cl-icon-actions">
+                    <button type="button" class="cl-icon-btn" id="cl-sandbox-undo" title="Undo" aria-label="Undo">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M20 20v-7a4 4 0 0 0-4-4H4"/></svg>
+                    </button>
+                    <button type="button" class="cl-icon-btn" id="cl-sandbox-replay" title="Replay" aria-label="Replay">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                    </button>
+                    <button type="button" class="cl-icon-btn" id="cl-sandbox-clear" title="Clear" aria-label="Clear">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/></svg>
+                    </button>
+                  </div>
+                </div>
+                <div class="cl-swatches">
+                  <div class="cl-swatch-group" id="cl-sandbox-swatches"></div>
+                  <button type="button" class="cl-mood-mini-btn" id="cl-sandbox-mood-btn" title="Switch mood palette">Dreamy</button>
+                </div>
+                <div class="cl-phone-homebar" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="cl-try" id="try">
+        <div class="cl-try-copy">
+          <p class="cl-eyebrow cl-in" style="--j:0">Aperçu interactif</p>
+          <h2 class="cl-section-title cl-in" style="--j:1">
+            Cette toile <em>fleurit</em> sous votre doigt.
+          </h2>
+          <p class="cl-section-lede cl-in" style="--j:1">Le même moteur aquarelle que l’app Apple native. Maintenez une zone sur l’iPhone pour voir le pigment s’étendre sans jamais franchir un trait.</p>
+          <ol class="cl-try-steps">
+            <li class="cl-try-step cl-in" style="--j:2" data-try-step="1">
+            <span class="cl-try-step-num">1</span>
+            <div><strong>Maintenir dans une zone</strong><span>Plus vous appuyez longtemps, plus le lavis aquarelle s’épanouit tout en restant dans la forme.</span></div>
+          </li><li class="cl-try-step cl-in" style="--j:3" data-try-step="2">
+            <span class="cl-try-step-num">2</span>
+            <div><strong>Passer au pinceau intelligent</strong><span>Tracez librement au-delà des bords : les traits restent automatiquement confinés à la zone de départ.</span></div>
+          </li><li class="cl-try-step cl-in" style="--j:4" data-try-step="3">
+            <span class="cl-try-step-num">3</span>
+            <div><strong>Lancer le replay animé</strong><span>Chaque éclosion et coup de pinceau se rejoue dans l’ordre, prêt pour l’export MP4/GIF ou le lien web.</span></div>
+          </li>
+          </ol>
+          <div
+            class="cl-try-earned cl-in"
+            style="--j:5"
+            id="cl-try-earned"
+            data-unlocked="false"
+            data-unlocked-title="La couleur a fleuri proprement dans les contours."
+            data-unlocked-body="Essayez le pinceau ou touchez Replay pour revoir tout le processus."
+          >
+            <div>
+              <p class="cl-try-earned-title" id="cl-earned-title">Maintenez une forme sur l’iPhone pour essayer en direct.</p>
+              <p class="cl-try-earned-body" id="cl-earned-body">Changez de dessin en haut de l’écran ou lancez le replay après votre première touche.</p>
+            </div>
+            <button type="button" class="cl-btn cl-btn--sm" id="cl-earned-replay">Rejouer</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- BEAT 3: Three Quiet Steps -->
+  <section class="cl-section cl-section--tinted">
+    <div class="cl-inner">
+      <div class="cl-center-head" data-reveal>
+        <p class="cl-eyebrow">Trois étapes apaisantes</p>
+        <h2 class="cl-section-title">Colorier avec ChromaLilt devient tout simple.</h2>
+        <p class="cl-section-lede">Pas de calques complexes, pas de compte ni de publicité. Écoutez la pluie douce et laissez la couleur éclore à votre rythme.</p>
+      </div>
+      <div class="cl-steps-grid">
+        <article class="cl-step-card" data-reveal style="--stagger:0">
+          <div class="cl-step-visual">
+            <span class="cl-step-num">01</span>
+            <svg width="164" height="98" viewBox="0 0 164 98" fill="none" aria-hidden="true">
+          <rect x="18" y="14" width="54" height="70" rx="10" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.28" stroke-width="1.6"/>
+          <path d="M32 48C32 37 45 31 54 39C62 46 57 60 45 60C36 60 32 54 32 48Z" stroke="currentColor" stroke-opacity="0.7" stroke-width="1.8"/>
+          <path d="M78 49H100M95 43L101 49L95 55" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="108" y="14" width="44" height="70" rx="10" fill="var(--teal)" fill-opacity="0.12" stroke="var(--teal)" stroke-width="1.6"/>
+          <circle cx="130" cy="48" r="13" fill="var(--rose)" fill-opacity="0.45"/>
+          <circle cx="130" cy="48" r="13" stroke="currentColor" stroke-opacity="0.75" stroke-width="1.7"/>
+        </svg>
+          </div>
+          <div>
+            <h3>Choisir ou importer une page</h3>
+            <p>Partez de 28 illustrations vectorielles ou importez vos propres dessins SVG, PNG ou JPG.</p>
+          </div>
+        </article><article class="cl-step-card" data-reveal style="--stagger:1">
+          <div class="cl-step-visual">
+            <span class="cl-step-num">02</span>
+            <svg width="164" height="98" viewBox="0 0 164 98" fill="none" aria-hidden="true">
+          <circle cx="82" cy="49" r="34" fill="var(--violet)" fill-opacity="0.16"/>
+          <circle cx="82" cy="49" r="22" fill="var(--rose)" fill-opacity="0.34"/>
+          <path d="M82 15C65 27 65 71 82 83C99 71 99 27 82 15Z" stroke="currentColor" stroke-opacity="0.82" stroke-width="2"/>
+          <path d="M46 49C58 34 106 34 118 49" stroke="var(--teal)" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 5"/>
+          <circle cx="82" cy="49" r="5" fill="var(--teal)"/>
+        </svg>
+          </div>
+          <div>
+            <h3>Éclore et peindre dans les bords</h3>
+            <p>Maintenez pour créer des lavis aquarelle sur 4 textures de papier, puis affinez au pinceau intelligent.</p>
+          </div>
+        </article><article class="cl-step-card" data-reveal style="--stagger:2">
+          <div class="cl-step-visual">
+            <span class="cl-step-num">03</span>
+            <svg width="164" height="98" viewBox="0 0 164 98" fill="none" aria-hidden="true">
+          <rect x="20" y="16" width="124" height="66" rx="14" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5"/>
+          <circle cx="52" cy="49" r="18" fill="var(--teal-soft)" fill-opacity="0.32" stroke="currentColor" stroke-opacity="0.7" stroke-width="1.6"/>
+          <path d="M48 42L60 49L48 56V42Z" fill="var(--teal)"/>
+          <rect x="82" y="38" width="46" height="7" rx="3.5" fill="currentColor" fill-opacity="0.18"/>
+          <rect x="82" y="52" width="34" height="6" rx="3" fill="var(--violet)" fill-opacity="0.45"/>
+        </svg>
+          </div>
+          <div>
+            <h3>Journal, MP4/GIF et lien replay</h3>
+            <p>Enregistrez dans le Color Journal, exportez des vidéos MP4, GIF animés, PNG encadrés/transparents ou un lien replay web.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEAT 4: See ChromaLilt in Action (3-Tab Interactive Product Theater) -->
+  <section class="cl-section" id="action">
+    <div class="cl-inner">
+      <div class="cl-center-head" data-reveal>
+        <p class="cl-eyebrow">ChromaLilt en action</p>
+        <h2 class="cl-section-title">Trois moteurs signatures, en direct.</h2>
+        <p class="cl-section-lede">Testez le détourage intelligent, comparez l’import de traits et regardez un replay web en action.</p>
+      </div>
+
+      <div class="cl-theater-tabs" role="tablist" aria-label="Product demonstrations" data-reveal>
+        <button type="button" class="cl-tab-btn is-active" data-theater-tab="clip" role="tab" aria-selected="true">Pinceau intelligent</button>
+        <button type="button" class="cl-tab-btn" data-theater-tab="import" role="tab" aria-selected="false">Import SVG &amp; PNG</button>
+        <button type="button" class="cl-tab-btn" data-theater-tab="replay" role="tab" aria-selected="false">Lien Replay</button>
+      </div>
+
+      <div class="cl-theater-shell" data-reveal>
+        <!-- Tab 1: Smart Edge Clipping -->
+        <div class="cl-theater-panel is-active" data-theater-panel="clip" role="tabpanel">
+          <div class="cl-theater-copy">
+            <span class="cl-theater-kicker">Masquage par zone</span>
+            <h3>Peignez librement, sans jamais dépasser l’encre.</h3>
+            <p>Commencez votre trait dans un pétale et balayez au-delà du bord : ChromaLilt verrouille le masque sur la forme active pour un rendu toujours impeccable.</p>
+            <ul class="cl-theater-bullets"><li>Plus besoin de zoomer minutieusement pour rester propre dans les angles.</li><li>Glissez directement sur cette toile pour tester le masquage en direct.</li><li>Fonctionne à l’identique pour Hold to Bloom et le pinceau sur les formes SVG.</li></ul>
+          </div>
+          <div class="cl-theater-stage">
+            <div class="cl-demo-canvas-frame">
+              <canvas id="cl-clip-canvas" aria-label="Smart Edge Brush live clipping demo"></canvas>
+            </div>
+            <div class="cl-demo-bar">
+              <button type="button" class="cl-btn cl-btn--sm" id="cl-clip-reset">Relancer la démo</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Import SVG / PNG / JPG -->
+        <div class="cl-theater-panel" data-theater-panel="import" role="tabpanel">
+          <div class="cl-theater-copy">
+            <span class="cl-theater-kicker">Apportez vos propres traits</span>
+            <h3>Transformez tout SVG, PNG ou JPG en feuille papier coton.</h3>
+            <p>Importez une illustration ou un croquis. ChromaLilt retire les couleurs parasites, rend les formes SVG fermées remplissables et propose un aperçu côte à côte avec réglages d’épaisseur et de nettoyage du fond.</p>
+            <ul class="cl-theater-bullets"><li>Les formes SVG fermées deviennent des zones indépendantes pour Hold to Bloom.</li><li>Aperçu comparatif en direct pour vos croquis PNG et JPG avec curseurs de réglage.</li><li>Vos pages restent privées sur votre appareil ou se synchronisent via votre iCloud privé.</li></ul>
+          </div>
+          <div class="cl-theater-stage">
+            <div class="cl-import-compare" id="cl-import-compare" style="--split:50%">
+              <div class="cl-import-layer">
+                <canvas id="cl-import-before" aria-label="Original artwork file"></canvas>
+              </div>
+              <div class="cl-import-layer cl-import-layer--after">
+                <canvas id="cl-import-after" aria-label="Clean ChromaLilt line art"></canvas>
+              </div>
+              <span class="cl-import-pill cl-import-pill--left">Fichier d’origine</span>
+              <span class="cl-import-pill cl-import-pill--right">Prêt dans ChromaLilt</span>
+              <div class="cl-import-divider" aria-hidden="true"><div class="cl-import-handle">↔</div></div>
+              <input type="range" class="cl-import-range" id="cl-import-range" min="8" max="92" value="50" aria-label="Compare original and cleaned line art">
+            </div>
+            <div class="cl-demo-bar">
+              <button type="button" class="cl-art-chip is-active" data-import-preset="tea-corner">Tea Corner (SVG)</button>
+              <button type="button" class="cl-art-chip" data-import-preset="window-cat">Window Cat (PNG)</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Process Replay Link -->
+        <div class="cl-theater-panel" data-theater-panel="replay" role="tabpanel">
+          <div class="cl-theater-copy">
+            <span class="cl-theater-kicker">MP4, GIF &amp; Replay Web</span>
+            <h3>Partagez le calme du trajet, pas seulement l’image finale.</h3>
+            <p>Exportez des vidéos timelapse MP4, des GIF animés, des cartes encadrées, des impressions nettes ou des PNG transparents — ou partagez un lien replay web fluide.</p>
+            <ul class="cl-theater-bullets"><li>Export natif MP4 timelapse et GIF animé avec grain du papier conservé.</li><li>Options Carte encadrée, Impression nette et PNG transparent prêtes à partager.</li><li>Liens replay web lisibles sur mobile et ordinateur sans aucune app requise.</li></ul>
+          </div>
+          <div class="cl-theater-stage">
+            <div class="cl-replay-urlbar">
+              <span class="cl-replay-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="cl-replay-url" id="cl-replay-url">chromalilt-api.luopeike.com/r/pocket-planet</span>
+            </div>
+            <div class="cl-demo-canvas-frame">
+              <canvas id="cl-replay-canvas" aria-label="Shared coloring process replay theater"></canvas>
+            </div>
+            <div class="cl-demo-bar">
+              <button type="button" class="cl-btn cl-btn--sm" id="cl-replay-toggle" data-label-play="Lire" data-label-pause="Pause">Pause</button>
+              <button type="button" class="cl-btn cl-btn--sm" id="cl-replay-restart">Recommencer</button>
+              <div class="cl-progress-track" aria-hidden="true"><div class="cl-progress-fill" id="cl-replay-progress"></div></div>
+            </div>
+            <div class="cl-demo-bar">
+              <button type="button" class="cl-art-chip is-active" data-replay-art="pocket-planet">Pocket Planet</button>
+              <button type="button" class="cl-art-chip" data-replay-art="koi-ribbon">Koi Ribbon</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEAT 5: Full-Bleed Interactive Mood Atelier -->
+  <section class="cl-moods" id="moods">
+    <div class="cl-moods-card" data-reveal>
+      <div class="cl-moods-layout">
+        <div>
+          <p class="cl-eyebrow">Six palettes d’ambiance</p>
+          <h2 class="cl-section-title">
+            Chaque page mérite sa propre <em>ambiance.</em>
+          </h2>
+          <p class="cl-section-lede">Chaque ambiance ajuste les teintes mais aussi la vitesse d’éclosion et la densité du pigment, pour accorder le geste à votre rythme.</p>
+          <div class="cl-mood-pills" role="group" aria-label="Mood palettes">
+            <button type="button" class="cl-mood-pill is-active" data-mood-select="calm" style="--pill-color:#3D7AA8" aria-pressed="true">
+            <span class="cl-mood-pill-dot"></span>Calm
+          </button><button type="button" class="cl-mood-pill" data-mood-select="warm" style="--pill-color:#D16B3D" aria-pressed="false">
+            <span class="cl-mood-pill-dot"></span>Warm
+          </button><button type="button" class="cl-mood-pill" data-mood-select="dreamy" style="--pill-color:#8763BD" aria-pressed="false">
+            <span class="cl-mood-pill-dot"></span>Dreamy
+          </button><button type="button" class="cl-mood-pill" data-mood-select="bright" style="--pill-color:#0F8C80" aria-pressed="false">
+            <span class="cl-mood-pill-dot"></span>Bright
+          </button><button type="button" class="cl-mood-pill" data-mood-select="moody" style="--pill-color:#474D6B" aria-pressed="false">
+            <span class="cl-mood-pill-dot"></span>Moody
+          </button><button type="button" class="cl-mood-pill" data-mood-select="free" style="--pill-color:#944563" aria-pressed="false">
+            <span class="cl-mood-pill-dot"></span>Free
+          </button>
+          </div>
+          <div class="cl-mood-specs">
+            <div class="cl-mood-swatches-row" id="cl-mood-swatches"></div>
+            <div class="cl-mood-metrics">
+              <div>
+                <div class="cl-mood-metric-label">Rythme d’éclosion</div>
+                <div class="cl-mood-metric-bar"><span id="cl-mood-pace-bar" style="width:45%"></span></div>
+              </div>
+              <div>
+                <div class="cl-mood-metric-label">Profondeur</div>
+                <div class="cl-mood-metric-bar"><span id="cl-mood-soft-bar" style="width:72%"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cl-mood-stage">
+          <canvas id="cl-mood-canvas" aria-label="Mood palette live watercolor preview"></canvas>
+          <div class="cl-mood-stage-caption">
+            <span id="cl-mood-caption">Calm · Moon Vase</span>
+            <span>SwiftUI Canvas</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEAT 6: Quiet Editorial Typographic Breath -->
+  <section class="cl-pull">
+    <div class="cl-pull-inner" data-reveal>
+      <p class="cl-pull-quote">Zéro compte. Zéro bruit. Juste la couleur qui <em>éclot.</em></p>
+      <p class="cl-pull-sub">Conçue comme un refuge pour cinq minutes de pause — sans inscription, sans publicité et sans interface envahissante.</p>
+    </div>
+  </section>
+
+  <!-- BEAT 7: Bento Feature Grid + Live 28-Artwork Shelf -->
+  <section class="cl-section cl-section--tinted" id="features">
+    <div class="cl-inner">
+      <div class="cl-center-head" data-reveal>
+        <p class="cl-eyebrow">Pensée pour iPhone, iPad, Mac &amp; Vision Pro</p>
+        <h2 class="cl-section-title">Des détails soignés sous une surface calme.</h2>
+        <p class="cl-section-lede">Tout ce qu’il faut pour des moments de coloriage apaisés, discrètement à portée de main.</p>
+      </div>
+
+      <div class="cl-bento">
+        <article class="cl-bento-card cl-bento-card--full" data-reveal>
+          <div class="cl-shelf-head">
+            <div>
+              <h3>28 pages structurées réparties en 7 collections</h3>
+              <p>Daily Bloom, Botanica, Cozy Rooms, Creatures, Tiny Worlds, Mindful Patterns et Starter Book. Cliquez sur une page ci-dessous pour la charger dans l’iPhone en haut.</p>
+            </div>
+            <span class="cl-eyebrow" style="margin:0">Cliquer pour colorier ↑</span>
+          </div>
+          <div class="cl-shelf-strip">
+            <button type="button" class="cl-shelf-item" data-shelf-art="sample-bloom">
+            <div class="cl-shelf-thumb"><canvas aria-label="First Bloom"></canvas></div>
+            <div class="cl-shelf-meta"><strong>First Bloom</strong><span>Daily Bloom</span></div>
+          </button><button type="button" class="cl-shelf-item" data-shelf-art="morning-sprout">
+            <div class="cl-shelf-thumb"><canvas aria-label="Morning Sprout"></canvas></div>
+            <div class="cl-shelf-meta"><strong>Morning Sprout</strong><span>Daily Bloom</span></div>
+          </button><button type="button" class="cl-shelf-item" data-shelf-art="tea-corner">
+            <div class="cl-shelf-thumb"><canvas aria-label="Tea Corner"></canvas></div>
+            <div class="cl-shelf-meta"><strong>Tea Corner</strong><span>Cozy Rooms</span></div>
+          </button><button type="button" class="cl-shelf-item" data-shelf-art="sleepy-fox">
+            <div class="cl-shelf-thumb"><canvas aria-label="Sleepy Fox"></canvas></div>
+            <div class="cl-shelf-meta"><strong>Sleepy Fox</strong><span>Creatures</span></div>
+          </button><button type="button" class="cl-shelf-item" data-shelf-art="pocket-planet">
+            <div class="cl-shelf-thumb"><canvas aria-label="Pocket Planet"></canvas></div>
+            <div class="cl-shelf-meta"><strong>Pocket Planet</strong><span>Tiny Worlds</span></div>
+          </button><button type="button" class="cl-shelf-item" data-shelf-art="mandala-seed">
+            <div class="cl-shelf-thumb"><canvas aria-label="Mandala Seed"></canvas></div>
+            <div class="cl-shelf-meta"><strong>Mandala Seed</strong><span>Mindful Patterns</span></div>
+          </button>
+          </div>
+        </article>
+        <article class="cl-bento-card cl-bento-card--wide" data-reveal style="--stagger:0">
+          <div class="cl-bento-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+          <div>
+            <h3>Color Journal, MP4/GIF et PNG encadrés</h3>
+            <p>Enregistrez vos brouillons avec protection avant de quitter. Exportez en vidéo MP4, GIF animé, carte encadrée, impression nette, PNG transparent ou lien replay web.</p>
+          </div>
+        </article><article class="cl-bento-card " data-reveal style="--stagger:1">
+          <div class="cl-bento-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+          <div>
+            <h3>4 textures de papier &amp; ambiance sonore intégrée</h3>
+            <p>Choisissez Warm Wove, Cold Press, Linen ou Smooth et détendez-vous avec pluie douce, bourdon chaud ou ruisseau en parallèle de votre musique.</p>
+          </div>
+        </article><article class="cl-bento-card " data-reveal style="--stagger:2">
+          <div class="cl-bento-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
+          <div>
+            <h3>Rituel Today’s Bloom 7 jours &amp; widgets</h3>
+            <p>Entretenez une habitude douce avec Today’s Bloom et ses 7 points quotidiens, ainsi que des widgets sur l’écran d’accueil ou le bureau Mac.</p>
+          </div>
+        </article><article class="cl-bento-card cl-bento-card--wide" data-reveal style="--stagger:3">
+          <div class="cl-bento-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></div>
+          <div>
+            <h3>Confidentialité locale &amp; synchro iCloud privée</h3>
+            <p>Aucun compte, aucune pub, aucun suivi. Synchronisation optionnelle privée via CloudKit entre iPhone, iPad, Mac et Apple Vision Pro.</p>
+          </div>
+        </article><article class="cl-bento-card cl-bento-card--wide" data-reveal style="--stagger:4">
+          <div class="cl-bento-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg></div>
+          <div>
+            <h3>Mode Apple Pencil, zoom &amp; repère de zones</h3>
+            <p>Zoomez finement dans les illustrations de 14+ zones, activez Apple Pencil Only, la loupe pipette et la mise en évidence des zones non coloriées.</p>
+          </div>
+        </article><article class="cl-bento-card " data-reveal style="--stagger:5">
+          <div class="cl-bento-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></div>
+          <div>
+            <h3>Papier clair &amp; sombre adaptatif</h3>
+            <p>Suit l’apparence système : papier coton chaleureux le jour, papier studio anthracite doux et reposant la nuit.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEAT 8: Clean Accordion FAQ + Final Transformation CTA -->
+  <section class="cl-section" id="faq">
+    <div class="cl-inner">
+      <div class="cl-center-head" data-reveal>
+        <p class="cl-eyebrow">Questions fréquentes</p>
+        <h2 class="cl-section-title">Tout ce que vous pourriez vous demander.</h2>
+      </div>
+      <div class="cl-faq-grid">
+        <details class="cl-faq-item" data-reveal style="--stagger:0" open>
+          <summary>En quoi Hold to Bloom diffère-t-il d’un remplissage classique ?<span class="cl-faq-plus" aria-hidden="true"></span></summary>
+          <p class="cl-faq-answer">Le remplissage classique pose un aplat instantané. Hold to Bloom fait grandir une aquarelle radiale depuis votre doigt : un appui bref crée une touche légère, un appui long diffuse une profondeur organique dans les contours.</p>
+        </details><details class="cl-faq-item" data-reveal style="--stagger:1">
+          <summary>Puis-je importer mes propres dessins ou croquis ?<span class="cl-faq-plus" aria-hidden="true"></span></summary>
+          <p class="cl-faq-answer">Oui. ChromaLilt importe les fichiers SVG, PNG et JPG directement depuis votre appareil, avec un aperçu comparatif en direct et des réglages d’épaisseur et de nettoyage du fond.</p>
+        </details><details class="cl-faq-item" data-reveal style="--stagger:2">
+          <summary>Comment fonctionnent les exports MP4/GIF, PNG et liens replay ?<span class="cl-faq-plus" aria-hidden="true"></span></summary>
+          <p class="cl-faq-answer">Ouvrez une œuvre dans le Color Journal pour exporter une carte encadrée, une impression nette, un PNG transparent, un timelapse MP4, un GIF animé ou un lien web replay.</p>
+        </details><details class="cl-faq-item" data-reveal style="--stagger:3">
+          <summary>Inclut-elle des textures de papier, sons d’ambiance et outils Apple Pencil ?<span class="cl-faq-plus" aria-hidden="true"></span></summary>
+          <p class="cl-faq-answer">Oui. 4 textures (Warm Wove, Cold Press, Linen, Smooth), 3 ambiances (pluie douce, bourdon chaud, ruisseau), mode Apple Pencil Only, loupe pipette et repère de zones vides.</p>
+        </details><details class="cl-faq-item" data-reveal style="--stagger:4">
+          <summary>Faut-il un compte et comment fonctionne iCloud Sync ?<span class="cl-faq-plus" aria-hidden="true"></span></summary>
+          <p class="cl-faq-answer">Aucun compte n’est requis, sans pub ni suivi. Tout fonctionne hors ligne. Si iCloud Sync est activé, vos données restent dans votre compte CloudKit privé Apple.</p>
+        </details><details class="cl-faq-item" data-reveal style="--stagger:5">
+          <summary>Quels appareils Apple et widgets sont pris en charge ?<span class="cl-faq-plus" aria-hidden="true"></span></summary>
+          <p class="cl-faq-answer">ChromaLilt est native en SwiftUI pour iPhone, iPad, Mac et Apple Vision Pro, avec les widgets Today’s Bloom et Weekly Blooms.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cl-final-wrap">
+    <div class="cl-final" data-reveal>
+      <picture class="cl-icon-picture"><source srcset="/images/app-icon-dark.png" media="(prefers-color-scheme: dark)"><img class="cl-final-icon" src="/images/app-icon.png" alt="ChromaLilt icon"></picture>
+      <h2>Votre rituel de coloriage calme, prêt à chaque pause.</h2>
+      <p>Téléchargez ChromaLilt sur l’App Store — 28 pages structurées, import SVG/PNG/JPG, pluie douce, widgets et Hold to Bloom vous attendent.</p>
+      <div class="cl-final-actions">
+        <a class="cl-btn cl-btn--accent" href="https://apps.apple.com/app/id6775740156">
+          <img class="cl-store-icon" src="/images/app-store-icon.svg" alt="App Store">
+          Télécharger sur l’App Store
+        </a>
+        <a class="cl-btn" href="/fr-FR/help">Aide</a>
+      </div>
+      <p class="cl-final-note">Sans compte · Synchro iCloud privée optionnelle · iPhone, iPad, Mac &amp; Apple Vision Pro</p>
+    </div>
+  </section>
+</main>
+  <footer class="cl-footer">
+  <div class="cl-footer-inner">
+    <div class="cl-footer-brand">
+      <a class="cl-brand" href="/fr-FR/">
+        <picture class="cl-icon-picture"><source srcset="/images/app-icon-dark.png" media="(prefers-color-scheme: dark)"><img src="/images/app-icon.png" alt="ChromaLilt"></picture>
+        <span>ChromaLilt</span>
+      </a>
+      <p>ChromaLilt — le coloriage calme qui fleurit.</p>
+    </div>
+    <nav class="cl-footer-links" aria-label="Footer">
+      <a href="/fr-FR/">Accueil</a>
+      <a href="/fr-FR/help">Aide</a>
+      <a href="/fr-FR/support">Assistance</a>
+      <a href="/fr-FR/privacy-policy">Confidentialité</a>
+      <a href="https://apps.apple.com/app/id6775740156">App Store</a>
+    </nav>
+  </div>
+  <div class="cl-footer-locales">
+    <span>© 2026 ChromaLilt</span>
+    <div class="cl-locale-list"><a href="/en-US/">English</a><a href="/zh-Hans/">简体中文</a><a href="/zh-Hant/">繁體中文</a><a href="/ja/">日本語</a><a href="/ko/">한국어</a><a href="/de-DE/">Deutsch</a><a href="/fr-FR/" aria-current="true">Français</a><a href="/es-ES/">Español</a></div>
+  </div>
+</footer>
+  <script src="/js/artworks.js" defer></script>
+  <script src="/js/site.js" defer></script>
 </body>
 </html>

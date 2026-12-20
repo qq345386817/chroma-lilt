@@ -3,91 +3,590 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ChromaLilt 是一款放鬆塗色 App，支援長按綻色、智慧邊緣畫筆、本機進度保存和安靜的色彩日記。">
+  <meta name="description" content="在封閉線稿內長按綻放柔和色彩，支援匯入 SVG/PNG/JPG、4 種畫紙肌理、細雨白噪音、桌面小工具、選用私有 iCloud 同步及匯出 MP4/GIF 縮時動畫。">
   <meta name="robots" content="index,follow">
-  <meta property="og:title" content="ChromaLilt | 靜心著色 App">
-  <meta property="og:description" content="ChromaLilt 是一款放鬆塗色 App，支援長按綻色、智慧邊緣畫筆、本機進度保存和安靜的色彩日記。">
+  <meta name="apple-itunes-app" content="app-id=6775740156">
+  <meta property="og:title" content="ChromaLilt - 水彩著色與靜心填色本 | 按住綻放線稿插畫 App">
+  <meta property="og:description" content="在封閉線稿內長按綻放柔和色彩，支援匯入 SVG/PNG/JPG、4 種畫紙肌理、細雨白噪音、桌面小工具、選用私有 iCloud 同步及匯出 MP4/GIF 縮時動畫。">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://chroma-lilt.luopeike.com/zh-Hant/index.html">
-  <meta property="og:image" content="https://chroma-lilt.luopeike.com/images/app-icon.png">
+  <meta property="og:url" content="https://chroma-lilt.luopeike.com/zh-Hant/">
+  <meta property="og:image" content="https://chroma-lilt.luopeike.com/images/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://chroma-lilt.luopeike.com/images/app-icon.png">
-  <link rel="canonical" href="https://chroma-lilt.luopeike.com/zh-Hant/index.html">
-  <link rel="alternate" hreflang="en" href="https://chroma-lilt.luopeike.com/en-US/index.html">
-  <link rel="alternate" hreflang="zh-Hans" href="https://chroma-lilt.luopeike.com/zh-Hans/index.html">
-  <link rel="alternate" hreflang="zh-Hant" href="https://chroma-lilt.luopeike.com/zh-Hant/index.html">
-  <link rel="alternate" hreflang="ja" href="https://chroma-lilt.luopeike.com/ja/index.html">
-  <link rel="alternate" hreflang="ko" href="https://chroma-lilt.luopeike.com/ko/index.html">
-  <link rel="alternate" hreflang="de" href="https://chroma-lilt.luopeike.com/de-DE/index.html">
-  <link rel="alternate" hreflang="fr" href="https://chroma-lilt.luopeike.com/fr-FR/index.html">
-  <link rel="alternate" hreflang="es" href="https://chroma-lilt.luopeike.com/es-ES/index.html">
-  <link rel="alternate" hreflang="x-default" href="https://chroma-lilt.luopeike.com/en-US/index.html">
-  <link rel="apple-touch-icon" sizes="180x180" href="../favicon/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="../favicon/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="../favicon/favicon-16x16.png">
-  <link rel="manifest" href="../favicon/site.webmanifest">
-  <meta name="theme-color" content="#E85F86">
-  <link rel="stylesheet" href="../style/base.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://chroma-lilt.luopeike.com/#organization","name":"ChromaLilt","url":"https://chroma-lilt.luopeike.com","logo":"https://chroma-lilt.luopeike.com/images/app-icon.png"},{"@type":"WebSite","@id":"https://chroma-lilt.luopeike.com/#website","name":"ChromaLilt","url":"https://chroma-lilt.luopeike.com","publisher":{"@id":"https://chroma-lilt.luopeike.com/#organization"},"inLanguage":"zh-Hant"},{"@type":"WebPage","@id":"https://chroma-lilt.luopeike.com/zh-Hant/index.html#webpage","url":"https://chroma-lilt.luopeike.com/zh-Hant/index.html","name":"ChromaLilt | 靜心著色 App","description":"ChromaLilt 是一款放鬆塗色 App，支援長按綻色、智慧邊緣畫筆、本機進度保存和安靜的色彩日記。","isPartOf":{"@id":"https://chroma-lilt.luopeike.com/#website"},"publisher":{"@id":"https://chroma-lilt.luopeike.com/#organization"},"inLanguage":"zh-Hant"},{"@type":"SoftwareApplication","@id":"https://chroma-lilt.luopeike.com/#app","name":"ChromaLilt","applicationCategory":"LifestyleApplication","operatingSystem":"iOS, iPadOS","url":"https://chroma-lilt.luopeike.com","downloadUrl":"https://apps.apple.com/app/id6775740156","image":"https://chroma-lilt.luopeike.com/images/app-icon.png","description":"ChromaLilt 是一款放鬆塗色 App，支援長按綻色、智慧邊緣畫筆、本機進度保存和安靜的色彩日記。","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
-  <title>ChromaLilt | 靜心著色 App</title>
+  <meta name="twitter:image" content="https://chroma-lilt.luopeike.com/images/og-card.png">
+  <link rel="canonical" href="https://chroma-lilt.luopeike.com/zh-Hant/">
+  <link rel="alternate" hreflang="en" href="https://chroma-lilt.luopeike.com/en-US/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://chroma-lilt.luopeike.com/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://chroma-lilt.luopeike.com/zh-Hant/">
+  <link rel="alternate" hreflang="ja" href="https://chroma-lilt.luopeike.com/ja/">
+  <link rel="alternate" hreflang="ko" href="https://chroma-lilt.luopeike.com/ko/">
+  <link rel="alternate" hreflang="de" href="https://chroma-lilt.luopeike.com/de-DE/">
+  <link rel="alternate" hreflang="fr" href="https://chroma-lilt.luopeike.com/fr-FR/">
+  <link rel="alternate" hreflang="es" href="https://chroma-lilt.luopeike.com/es-ES/">
+  <link rel="alternate" hreflang="x-default" href="https://chroma-lilt.luopeike.com/en-US/">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FAF7F2">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111013">
+  <link rel="stylesheet" href="/style/base.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://chroma-lilt.luopeike.com/#organization","name":"ChromaLilt","url":"https://chroma-lilt.luopeike.com/","logo":"https://chroma-lilt.luopeike.com/images/app-icon.png","email":"cameoshell09@gmail.com"},{"@type":"WebSite","@id":"https://chroma-lilt.luopeike.com/#website","name":"ChromaLilt","url":"https://chroma-lilt.luopeike.com/","publisher":{"@id":"https://chroma-lilt.luopeike.com/#organization"},"inLanguage":"zh-Hant"},{"@type":"WebPage","@id":"https://chroma-lilt.luopeike.com/zh-Hant/#webpage","url":"https://chroma-lilt.luopeike.com/zh-Hant/","name":"ChromaLilt - 水彩著色與靜心填色本 | 按住綻放線稿插畫 App","description":"在封閉線稿內長按綻放柔和色彩，支援匯入 SVG/PNG/JPG、4 種畫紙肌理、細雨白噪音、桌面小工具、選用私有 iCloud 同步及匯出 MP4/GIF 縮時動畫。","dateModified":"2026-12-21","isPartOf":{"@id":"https://chroma-lilt.luopeike.com/#website"},"publisher":{"@id":"https://chroma-lilt.luopeike.com/#organization"},"inLanguage":"zh-Hant"},{"@type":"SoftwareApplication","@id":"https://chroma-lilt.luopeike.com/#app","name":"ChromaLilt","alternateName":"ChromaLilt - 水彩著色與靜心填色本","applicationCategory":"DesignApplication","operatingSystem":"iOS, iPadOS, macOS, visionOS","softwareVersion":"1.0.0","url":"https://chroma-lilt.luopeike.com/zh-Hant/","downloadUrl":"https://apps.apple.com/app/id6775740156","installUrl":"https://apps.apple.com/app/id6775740156","image":"https://chroma-lilt.luopeike.com/images/app-icon.png","screenshot":"https://chroma-lilt.luopeike.com/images/og-card.png","description":"在封閉線稿內長按綻放柔和色彩，支援匯入 SVG/PNG/JPG、4 種畫紙肌理、細雨白噪音、桌面小工具、選用私有 iCloud 同步及匯出 MP4/GIF 縮時動畫。","inLanguage":["en-US","zh-Hans","zh-Hant","ja","ko","de-DE","fr-FR","es-ES"],"featureList":["色彩日記、MP4/GIF 縮時與畫框匯出","4 種畫紙肌理與內建環境白噪音","今日綻放 7 日儀式與桌面小工具","本機優先隱私與選用私有 iCloud 同步","Apple Pencil 模式、縮放與未塗提示","自適應日間與深色畫室棉紙"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"FAQPage","@id":"https://chroma-lilt.luopeike.com/zh-Hant/#faq","mainEntity":[{"@type":"Question","name":"「長按綻色」和普通一鍵填色有什麼不同？","acceptedAnswer":{"@type":"Answer","text":"普通填色是生硬的純色瞬間鋪滿；「長按綻色」會從指尖落點生長出柔和的徑向水彩暈染——輕按是一抹淡彩，長按則逐漸鋪滿並呈現通透層次，且全程自動裁切在線稿邊界之內。"}},{"@type":"Question","name":"可以匯入我自己的線稿或插畫嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。ChromaLilt 支援從裝置直接匯入 SVG、PNG 與 JPG。匯入 SVG 時閉合形狀會自動識別為獨立可填區域；PNG/JPG 線稿提供首屏並排對照預覽，可即時調節線條粗細與背景淨化。"}},{"@type":"Question","name":"MP4/GIF 縮時匯出、PNG 成品與重播連結怎麼用？","acceptedAnswer":{"@type":"Answer","text":"在色彩日記中打開任意作品，即可選擇畫框卡片、純淨列印或透明 PNG 匯出，生成帶畫紙紋理的 MP4 縮時影片與 GIF 動圖，或分享無需安裝 App 的網頁重播連結。"}},{"@type":"Question","name":"是否支援畫紙紋理、環境白噪音與 Apple Pencil？","acceptedAnswer":{"@type":"Answer","text":"支援。內建 4 種畫紙肌理（暖紋、冷壓、亞麻、順滑），3 種程式化環境音（細雨、暖調、林間溪流），並提供 Apple Pencil 防誤觸模式、放大鏡吸管與未塗區域高亮功能。"}},{"@type":"Question","name":"需要註冊帳號嗎？iCloud 同步安全嗎？","acceptedAnswer":{"@type":"Answer","text":"完全不需要帳號，無廣告與追蹤，日常著色可純離線運作。開啟選用的 iCloud 同步後，進度、匯入線稿、收藏、自訂色票與打卡紀錄會透過 Apple 私有 CloudKit 與鍵值儲存同步，開發者無法讀取。"}},{"@type":"Question","name":"支援哪些 Apple 裝置與桌面小工具？","acceptedAnswer":{"@type":"Answer","text":"ChromaLilt 使用 SwiftUI 原生打造，全面支援 iPhone、iPad、Mac 與 Apple Vision Pro，並提供「今日綻放」與「本週作品」桌面 WidgetKit 小工具。"}}]}]}</script>
+  <title>ChromaLilt - 水彩著色與靜心填色本 | 按住綻放線稿插畫 App</title>
 </head>
 <body>
-  <div class="page">
-    <div class="container">
-      <header class="topbar">
-  <a class="brand" href="../zh-Hant/index.html" aria-label="ChromaLilt home">
-    <img src="../favicon/apple-touch-icon.png" alt="">
-    <span>ChromaLilt</span>
-  </a>
-  <nav class="nav" aria-label="Primary">
-    <a href="../zh-Hant/index.html">首頁</a>
-    <a href="../zh-Hant/help.html">說明</a>
-    <a href="../zh-Hant/support.html">支援</a>
-    <a href="../zh-Hant/privacy-policy.html">隱私</a>
-    <label class="language-switch"><span>語言</span><select aria-label="語言" onchange="if (this.value) window.location.href=this.value"><option value="../en-US/index.html">English</option><option value="../zh-Hans/index.html">简体中文</option><option value="../zh-Hant/index.html" selected>繁體中文</option><option value="../ja/index.html">日本語</option><option value="../ko/index.html">한국어</option><option value="../de-DE/index.html">Deutsch</option><option value="../fr-FR/index.html">Français</option><option value="../es-ES/index.html">Español</option></select></label>
-  </nav>
-</header>
-      <main>
-  <section class="hero">
-    <div class="hero-copy">
-      <p class="kicker">適用於 iPhone 和 iPad 的安靜塗色 App</p>
-      <h1>ChromaLilt</h1>
-      <p class="lead">在結構化線稿區域中長按，讓顏料慢慢綻開。切換到邊緣裁切畫筆補上柔和筆觸，完成作品後保存到 Color Journal。</p>
-      <div class="actions"><a class="button primary" href="https://apps.apple.com/app/id6775740156"><img class="store-icon" src="../images/app-store-icon.svg" alt="">前往 App Store 下載</a><a class="button" href="help.html">說明</a></div>
-    </div>
-    <div class="product-panel" aria-label="ChromaLilt 涂色预览">
-      <div class="phone-preview">
-        <div class="phone-top"></div>
-        <div class="canvas-card">
-          <div class="sun"></div>
-          <div class="flower flower-a"></div>
-          <div class="flower flower-b"></div>
-          <div class="flower flower-c"></div>
-        </div>
-        <div class="tool-pills"><span>长按绽色</span><span>智能边缘画笔</span></div>
-      </div>
-      <div class="panel-stats"><span>长按绽色</span><span>智能边缘画笔</span><span>色彩日记</span></div>
-    </div>
-  </section>
-  <section class="section">
-    <h2>为短时间、低压力的涂色片刻设计</h2>
-    <div class="feature-grid">
-      <article class="feature"><strong>长按生成柔和色彩</strong><p>在区域内长按即可生成水彩般的渐变色块，不会溢出线稿。</p></article>
-      <article class="feature"><strong>沿边界安心涂抹</strong><p>智能画笔会把笔触限制在当前图形里，让页面保持干净。</p></article>
-      <article class="feature"><strong>保存每一页进度</strong><p>进度本地保存，完成的作品会进入日记，也可以导出图片分享。</p></article>
-    </div>
-  </section>
-  <section class="section split">
-    <div><h2>内置初始涂色图</h2><p>从小星球、花朵、舒适房间细节和放松图案开始。每张图都适配 ChromaLilt 的绽色和画笔工具。</p></div>
-    <a class="button primary" href="https://apps.apple.com/app/id6775740156"><img class="store-icon" src="../images/app-store-icon.svg" alt="">前往 App Store 下載</a>
-  </section>
-  <section class="section split">
-    <div><h2>需要帮助？</h2><p>先了解核心手势、导出流程和隐私模型，再开始第一张涂色页。</p></div>
-    <a class="button compact" href="help.html">說明</a>
-  </section>
-</main>
-      <footer class="footer">ChromaLilt - 會綻放的安靜塗色。</footer>
+  <header class="cl-header" data-scrolled="false" data-open="false">
+  <div class="cl-header-inner">
+    <a class="cl-brand" href="/zh-Hant/">
+      <picture class="cl-icon-picture"><source srcset="/images/app-icon-dark.png" media="(prefers-color-scheme: dark)"><img src="/images/app-icon.png" alt="ChromaLilt"></picture>
+      <span>ChromaLilt</span>
+    </a>
+    <nav class="cl-nav" aria-label="Primary">
+        <a href="#try">線上體驗</a>
+        <a href="#action">功能示範</a>
+        <a href="#moods">情緒色盤</a>
+        <a href="#features">細節設計</a>
+        <a href="#faq">常見問題</a>
+        <a href="/zh-Hant/help">說明</a>
+    </nav>
+    <div class="cl-header-actions">
+      <label class="cl-lang">
+        <span class="sr-only">語言</span>
+        <select aria-label="語言" onchange="if (this.value) window.location.href=this.value"><option value="/en-US/">English</option><option value="/zh-Hans/">简体中文</option><option value="/zh-Hant/" selected>繁體中文</option><option value="/ja/">日本語</option><option value="/ko/">한국어</option><option value="/de-DE/">Deutsch</option><option value="/fr-FR/">Français</option><option value="/es-ES/">Español</option></select>
+      </label>
+      <a class="cl-header-cta" href="https://apps.apple.com/app/id6775740156">
+        <img class="cl-store-icon" src="/images/app-store-icon.svg" alt="App Store">
+        <span>下載 App</span>
+      </a>
+      <button class="cl-menu-btn" type="button" aria-label="Menu" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path d="M2.5 5.25H15.5M2.5 9H15.5M2.5 12.75H15.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </button>
     </div>
   </div>
+  <nav class="cl-mobile-drawer" aria-label="Mobile navigation">
+        <a href="#try">線上體驗</a>
+        <a href="#action">功能示範</a>
+        <a href="#moods">情緒色盤</a>
+        <a href="#features">細節設計</a>
+        <a href="#faq">常見問題</a>
+        <a href="/zh-Hant/help">說明</a>
+    <a href="/zh-Hant/support">支援</a>
+    <a href="/zh-Hant/privacy-policy">隱私</a>
+  </nav>
+</header>
+  <main id="main">
+  <!-- BEAT 1 + BEAT 2: Sticky Interactive Hero & Hold-to-Bloom Sandbox Duo -->
+  <div class="cl-duo">
+    <div class="cl-duo-bg" aria-hidden="true">
+      <div class="cl-duo-bg-pin">
+        <div class="cl-duo-glow cl-duo-glow--hero"></div>
+        <div class="cl-duo-glow cl-duo-glow--try"></div>
+      </div>
+    </div>
+
+    <div class="cl-duo-grid">
+      <section class="cl-hero">
+        <p class="cl-eyebrow cl-rise cl-out" style="--d:0;--i:0">
+          <span class="cl-eyebrow-dot" aria-hidden="true"></span>
+          iPhone、iPad、Mac 與 Apple Vision Pro · 靜心著色工作室
+        </p>
+        <h1 class="cl-hero-title cl-rise cl-out" style="--d:1;--i:1">ChromaLilt</h1>
+        <p class="cl-hero-tagline cl-rise cl-out" style="--d:2;--i:2">
+          在形狀內輕按，看顏料慢慢<em>綻放。<span class="cl-wave" aria-hidden="true"><svg viewBox="0 0 240 16" preserveAspectRatio="none"><path d="M0 10 Q 15 2, 30 10 T 60 10 T 90 10 T 120 10 T 150 10 T 180 10 T 210 10 T 240 10" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg></span></em>
+        </p>
+        <p class="cl-hero-sub cl-rise cl-out" style="--d:3;--i:3">匯入你自己的 SVG、PNG 或 JPG 線稿，或從 7 大系列 28 張內建結構化線稿開始。長按綻開水彩暈染，切換 4 種畫紙肌理與細雨白噪音，並一鍵匯出 MP4/GIF 縮時動畫或網頁重播連結。</p>
+        <div class="cl-hero-actions cl-rise cl-out" style="--d:4;--i:4">
+          <a class="cl-btn cl-btn--primary" href="https://apps.apple.com/app/id6775740156">
+            <img class="cl-store-icon" src="/images/app-store-icon.svg" alt="App Store">
+            前往 App Store 下載
+          </a>
+          <a class="cl-btn" href="#try">立即試玩長按綻色 ↓</a>
+        </div>
+        <div class="cl-hero-meta cl-rise cl-out" style="--d:5;--i:5">
+          <span>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5L6.2 11.7L13 4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            28 張內建線稿 · 7 大系列
+          </span>
+          <span>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5L6.2 11.7L13 4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            支援 SVG / PNG / JPG 匯入
+          </span>
+          <span>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5L6.2 11.7L13 4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            無需帳號 · 選用私有 iCloud 同步
+          </span>
+        </div>
+      </section>
+
+      <div class="cl-duo-stage">
+        <div class="cl-duo-pin">
+          <div class="cl-phone-wrap cl-rise-phone">
+            <div class="cl-phone-hint" id="cl-phone-hint">
+              <span class="cl-phone-hint-dot" aria-hidden="true"></span>
+              <span>長按花瓣試試</span>
+            </div>
+            <div class="cl-phone">
+              <div class="cl-phone-screen">
+                <div class="cl-phone-statusbar" aria-hidden="true">
+                  <span>9:41</span>
+                  <div class="cl-phone-island"></div>
+                  <span>100%</span>
+                </div>
+                <div class="cl-phone-topbar">
+                  <div class="cl-phone-art-tabs" role="tablist" aria-label="Sample artworks">
+                    <button type="button" class="cl-art-chip is-active" data-sandbox-art="sample-bloom">First Bloom</button>
+                    <button type="button" class="cl-art-chip" data-sandbox-art="pocket-planet">Pocket Planet</button>
+                    <button type="button" class="cl-art-chip" data-sandbox-art="window-cat">Window Cat</button>
+                    <button type="button" class="cl-art-chip" data-sandbox-art="tea-corner">Tea Corner</button>
+                  </div>
+                  <span class="cl-phone-progress" id="cl-sandbox-progress">4/8 · 50%</span>
+                </div>
+                <div class="cl-canvas-stage">
+                  <canvas
+                    id="cl-hero-canvas"
+                    aria-label="Interactive ChromaLilt Hold to Bloom canvas"
+                    data-label-blooming="長按綻色 · 在任意線稿內按住"
+                    data-label-brushing="智慧邊緣畫筆 · 自動裁切不出界"
+                    data-label-replaying="正在回放著色過程"
+                  ></canvas>
+                  <div class="cl-canvas-badge" id="cl-sandbox-badge">
+                    <span class="cl-canvas-badge-dot" aria-hidden="true"></span>
+                    <span>長按綻色 · 在任意線稿內按住</span>
+                  </div>
+                </div>
+                <div class="cl-phone-tools">
+                  <div class="cl-mode-switch" role="group" aria-label="Coloring tool">
+                    <button type="button" class="cl-mode-btn is-active" data-sandbox-mode="bloom" aria-pressed="true">長按綻色</button>
+                    <button type="button" class="cl-mode-btn" data-sandbox-mode="brush" aria-pressed="false">邊緣畫筆</button>
+                  </div>
+                  <div class="cl-icon-actions">
+                    <button type="button" class="cl-icon-btn" id="cl-sandbox-undo" title="Undo" aria-label="Undo">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M20 20v-7a4 4 0 0 0-4-4H4"/></svg>
+                    </button>
+                    <button type="button" class="cl-icon-btn" id="cl-sandbox-replay" title="Replay" aria-label="Replay">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                    </button>
+                    <button type="button" class="cl-icon-btn" id="cl-sandbox-clear" title="Clear" aria-label="Clear">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/></svg>
+                    </button>
+                  </div>
+                </div>
+                <div class="cl-swatches">
+                  <div class="cl-swatch-group" id="cl-sandbox-swatches"></div>
+                  <button type="button" class="cl-mood-mini-btn" id="cl-sandbox-mood-btn" title="Switch mood palette">Dreamy</button>
+                </div>
+                <div class="cl-phone-homebar" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="cl-try" id="try">
+        <div class="cl-try-copy">
+          <p class="cl-eyebrow cl-in" style="--j:0">即時互動體驗</p>
+          <h2 class="cl-section-title cl-in" style="--j:1">
+            這塊畫布會在指尖<em>真實綻放。</em>
+          </h2>
+          <p class="cl-section-lede cl-in" style="--j:1">與原生 Apple 版一致的暈染與區域裁切演算法。在右側手機畫面中直接按住任意形狀，感受顏料溫柔擴散且絕不越界的靜心手感。</p>
+          <ol class="cl-try-steps">
+            <li class="cl-try-step cl-in" style="--j:2" data-try-step="1">
+            <span class="cl-try-step-num">1</span>
+            <div><strong>在區域內長按綻色</strong><span>按住時間越長，水彩暈染越舒展飽滿，並始終精準貼合線稿邊界。</span></div>
+          </li><li class="cl-try-step cl-in" style="--j:3" data-try-step="2">
+            <span class="cl-try-step-num">2</span>
+            <div><strong>切換智慧邊緣畫筆</strong><span>大膽跨過線稿自由塗抹——筆觸會自動裁切在起筆區域之內。</span></div>
+          </li><li class="cl-try-step cl-in" style="--j:4" data-try-step="3">
+            <span class="cl-try-step-num">3</span>
+            <div><strong>點擊回放重溫過程</strong><span>每一處暈染與筆觸都將按時間順序重演，支援匯出 MP4/GIF 或網頁重播連結。</span></div>
+          </li>
+          </ol>
+          <div
+            class="cl-try-earned cl-in"
+            style="--j:5"
+            id="cl-try-earned"
+            data-unlocked="false"
+            data-unlocked-title="色彩已在邊界內溫柔綻開。"
+            data-unlocked-body="再試試切換「邊緣畫筆」，或點擊回放預覽完整的過程動畫。"
+          >
+            <div>
+              <p class="cl-try-earned-title" id="cl-earned-title">在右側任意形狀內按住，立刻感受暈染。</p>
+              <p class="cl-try-earned-body" id="cl-earned-body">頂部可隨時切換線稿，塗上第一抹顏色後就能觸發過程回放。</p>
+            </div>
+            <button type="button" class="cl-btn cl-btn--sm" id="cl-earned-replay">立即回放</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- BEAT 3: Three Quiet Steps -->
+  <section class="cl-section cl-section--tinted">
+    <div class="cl-inner">
+      <div class="cl-center-head" data-reveal>
+        <p class="cl-eyebrow">三步靜心儀式</p>
+        <h2 class="cl-section-title">打開即畫，沒有多餘負擔。</h2>
+        <p class="cl-section-lede">沒有複雜圖層、沒有帳號門檻，也沒有廣告打擾。伴隨細雨聲，按照最自然的節奏完成一張屬於自己的小畫。</p>
+      </div>
+      <div class="cl-steps-grid">
+        <article class="cl-step-card" data-reveal style="--stagger:0">
+          <div class="cl-step-visual">
+            <span class="cl-step-num">01</span>
+            <svg width="164" height="98" viewBox="0 0 164 98" fill="none" aria-hidden="true">
+          <rect x="18" y="14" width="54" height="70" rx="10" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.28" stroke-width="1.6"/>
+          <path d="M32 48C32 37 45 31 54 39C62 46 57 60 45 60C36 60 32 54 32 48Z" stroke="currentColor" stroke-opacity="0.7" stroke-width="1.8"/>
+          <path d="M78 49H100M95 43L101 49L95 55" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="108" y="14" width="44" height="70" rx="10" fill="var(--teal)" fill-opacity="0.12" stroke="var(--teal)" stroke-width="1.6"/>
+          <circle cx="130" cy="48" r="13" fill="var(--rose)" fill-opacity="0.45"/>
+          <circle cx="130" cy="48" r="13" stroke="currentColor" stroke-opacity="0.75" stroke-width="1.7"/>
+        </svg>
+          </div>
+          <div>
+            <h3>挑選或匯入線稿</h3>
+            <p>從 7 大主題 28 張內建線稿出發，或直接匯入自己的 SVG、PNG、JPG 線稿圖片並即時淨化。</p>
+          </div>
+        </article><article class="cl-step-card" data-reveal style="--stagger:1">
+          <div class="cl-step-visual">
+            <span class="cl-step-num">02</span>
+            <svg width="164" height="98" viewBox="0 0 164 98" fill="none" aria-hidden="true">
+          <circle cx="82" cy="49" r="34" fill="var(--violet)" fill-opacity="0.16"/>
+          <circle cx="82" cy="49" r="22" fill="var(--rose)" fill-opacity="0.34"/>
+          <path d="M82 15C65 27 65 71 82 83C99 71 99 27 82 15Z" stroke="currentColor" stroke-opacity="0.82" stroke-width="2"/>
+          <path d="M46 49C58 34 106 34 118 49" stroke="var(--teal)" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 5"/>
+          <circle cx="82" cy="49" r="5" fill="var(--teal)"/>
+        </svg>
+          </div>
+          <div>
+            <h3>長按綻色與智慧筆觸</h3>
+            <p>長按擴散出柔和漸層色塊，搭配 4 種畫紙肌理與智慧邊緣畫筆細膩疊加，絕不塗出線外。</p>
+          </div>
+        </article><article class="cl-step-card" data-reveal style="--stagger:2">
+          <div class="cl-step-visual">
+            <span class="cl-step-num">03</span>
+            <svg width="164" height="98" viewBox="0 0 164 98" fill="none" aria-hidden="true">
+          <rect x="20" y="16" width="124" height="66" rx="14" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5"/>
+          <circle cx="52" cy="49" r="18" fill="var(--teal-soft)" fill-opacity="0.32" stroke="currentColor" stroke-opacity="0.7" stroke-width="1.6"/>
+          <path d="M48 42L60 49L48 56V42Z" fill="var(--teal)"/>
+          <rect x="82" y="38" width="46" height="7" rx="3.5" fill="currentColor" fill-opacity="0.18"/>
+          <rect x="82" y="52" width="34" height="6" rx="3" fill="var(--violet)" fill-opacity="0.45"/>
+        </svg>
+          </div>
+          <div>
+            <h3>日記留存、縮時影片與重播連結</h3>
+            <p>自動儲存至本機色彩日記，支援匯出 MP4 縮時影片、GIF 動圖、畫框/透明 PNG 或網頁重播連結。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEAT 4: See ChromaLilt in Action (3-Tab Interactive Product Theater) -->
+  <section class="cl-section" id="action">
+    <div class="cl-inner">
+      <div class="cl-center-head" data-reveal>
+        <p class="cl-eyebrow">核心特性現場示範</p>
+        <h2 class="cl-section-title">三大核心體驗，親手驗證。</h2>
+        <p class="cl-section-lede">滑動與塗抹即可直覺感受邊界裁切、線稿匯入淨化以及著色過程網頁回放。</p>
+      </div>
+
+      <div class="cl-theater-tabs" role="tablist" aria-label="Product demonstrations" data-reveal>
+        <button type="button" class="cl-tab-btn is-active" data-theater-tab="clip" role="tab" aria-selected="true">智慧邊緣畫筆</button>
+        <button type="button" class="cl-tab-btn" data-theater-tab="import" role="tab" aria-selected="false">線稿匯入淨化</button>
+        <button type="button" class="cl-tab-btn" data-theater-tab="replay" role="tab" aria-selected="false">過程回放連結</button>
+      </div>
+
+      <div class="cl-theater-shell" data-reveal>
+        <!-- Tab 1: Smart Edge Clipping -->
+        <div class="cl-theater-panel is-active" data-theater-panel="clip" role="tabpanel">
+          <div class="cl-theater-copy">
+            <span class="cl-theater-kicker">區域感知裁切</span>
+            <h3>放心落筆，顏色絕不溢出線稿。</h3>
+            <p>在花瓣內落筆後，即使手指大步劃過線稿外側，ChromaLilt 也會將筆觸牢牢鎖定在目前圖形遮罩內，讓畫面始終乾淨俐落。</p>
+            <ul class="cl-theater-bullets"><li>不必反覆放大細摳邊角，大筆觸也能保持極淨輪廓。</li><li>可以直接在右側畫布上按住拖動，親自測試越界不溢出。</li><li>無論是長按綻色還是畫筆疊加，都嚴格遵循結構化區域邊界。</li></ul>
+          </div>
+          <div class="cl-theater-stage">
+            <div class="cl-demo-canvas-frame">
+              <canvas id="cl-clip-canvas" aria-label="Smart Edge Brush live clipping demo"></canvas>
+            </div>
+            <div class="cl-demo-bar">
+              <button type="button" class="cl-btn cl-btn--sm" id="cl-clip-reset">重播自動示範</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Import SVG / PNG / JPG -->
+        <div class="cl-theater-panel" data-theater-panel="import" role="tabpanel">
+          <div class="cl-theater-copy">
+            <span class="cl-theater-kicker">匯入你的專屬線稿</span>
+            <h3>把任意 SVG、PNG 或 JPG 變成棉紙線稿。</h3>
+            <p>匯入你喜歡的插畫或手繪線稿。ChromaLilt 會自動去除原有干擾填色，將 SVG 閉合圖形識別為獨立可填區域，並提供 PNG/JPG 首屏並排對照預覽、線條粗細與背景淨化滑桿。</p>
+            <ul class="cl-theater-bullets"><li>SVG 閉合路徑自動解析為可獨立長按綻色的區域。</li><li>PNG 與 JPG 線稿即時並排對比，一鍵調節線條粗細與去除紙面陰影。</li><li>所有匯入作品預設儲存在裝置本機，並支援選用私有 iCloud 同步。</li></ul>
+          </div>
+          <div class="cl-theater-stage">
+            <div class="cl-import-compare" id="cl-import-compare" style="--split:50%">
+              <div class="cl-import-layer">
+                <canvas id="cl-import-before" aria-label="Original artwork file"></canvas>
+              </div>
+              <div class="cl-import-layer cl-import-layer--after">
+                <canvas id="cl-import-after" aria-label="Clean ChromaLilt line art"></canvas>
+              </div>
+              <span class="cl-import-pill cl-import-pill--left">原始檔案</span>
+              <span class="cl-import-pill cl-import-pill--right">ChromaLilt 可塗線稿</span>
+              <div class="cl-import-divider" aria-hidden="true"><div class="cl-import-handle">↔</div></div>
+              <input type="range" class="cl-import-range" id="cl-import-range" min="8" max="92" value="50" aria-label="Compare original and cleaned line art">
+            </div>
+            <div class="cl-demo-bar">
+              <button type="button" class="cl-art-chip is-active" data-import-preset="tea-corner">Tea Corner (SVG)</button>
+              <button type="button" class="cl-art-chip" data-import-preset="window-cat">Window Cat (PNG)</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Process Replay Link -->
+        <div class="cl-theater-panel" data-theater-panel="replay" role="tabpanel">
+          <div class="cl-theater-copy">
+            <span class="cl-theater-kicker">MP4 / GIF 與網頁重播</span>
+            <h3>分享顏色綻放的過程，而不只是靜態成品。</h3>
+            <p>完成作品後，可匯出帶畫紙紋理的 MP4 縮時影片、GIF 動圖、畫框卡片/純淨列印/透明背景 PNG，或一鍵生成輕量網頁重播連結。</p>
+            <ul class="cl-theater-bullets"><li>原生匯出 MP4 縮時影片與 GIF 動圖，完整保留紙面肌理與上色節奏。</li><li>提供畫框卡片、純淨列印與透明背景 PNG 三種成品匯出樣式。</li><li>網頁重播連結在手機與電腦瀏覽器均可流暢播放，無需安裝 App。</li></ul>
+          </div>
+          <div class="cl-theater-stage">
+            <div class="cl-replay-urlbar">
+              <span class="cl-replay-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="cl-replay-url" id="cl-replay-url">chromalilt-api.luopeike.com/r/pocket-planet</span>
+            </div>
+            <div class="cl-demo-canvas-frame">
+              <canvas id="cl-replay-canvas" aria-label="Shared coloring process replay theater"></canvas>
+            </div>
+            <div class="cl-demo-bar">
+              <button type="button" class="cl-btn cl-btn--sm" id="cl-replay-toggle" data-label-play="播放" data-label-pause="暫停">暫停</button>
+              <button type="button" class="cl-btn cl-btn--sm" id="cl-replay-restart">重頭播放</button>
+              <div class="cl-progress-track" aria-hidden="true"><div class="cl-progress-fill" id="cl-replay-progress"></div></div>
+            </div>
+            <div class="cl-demo-bar">
+              <button type="button" class="cl-art-chip is-active" data-replay-art="pocket-planet">Pocket Planet</button>
+              <button type="button" class="cl-art-chip" data-replay-art="koi-ribbon">Koi Ribbon</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEAT 5: Full-Bleed Interactive Mood Atelier -->
+  <section class="cl-moods" id="moods">
+    <div class="cl-moods-card" data-reveal>
+      <div class="cl-moods-layout">
+        <div>
+          <p class="cl-eyebrow">六套情緒色盤系統</p>
+          <h2 class="cl-section-title">
+            每一頁畫作，都有專屬的<em>情緒氛圍。</em>
+          </h2>
+          <p class="cl-section-lede">切換情緒不只改變配色，還會同步微調綻放速度與顏料透明度——靜謐色盤舒緩沉澱，明亮色盤清透輕快。</p>
+          <div class="cl-mood-pills" role="group" aria-label="Mood palettes">
+            <button type="button" class="cl-mood-pill is-active" data-mood-select="calm" style="--pill-color:#3D7AA8" aria-pressed="true">
+            <span class="cl-mood-pill-dot"></span>寧靜 Calm
+          </button><button type="button" class="cl-mood-pill" data-mood-select="warm" style="--pill-color:#D16B3D" aria-pressed="false">
+            <span class="cl-mood-pill-dot"></span>暖意 Warm
+          </button><button type="button" class="cl-mood-pill" data-mood-select="dreamy" style="--pill-color:#8763BD" aria-pressed="false">
+            <span class="cl-mood-pill-dot"></span>夢幻 Dreamy
+          </button><button type="button" class="cl-mood-pill" data-mood-select="bright" style="--pill-color:#0F8C80" aria-pressed="false">
+            <span class="cl-mood-pill-dot"></span>明亮 Bright
+          </button><button type="button" class="cl-mood-pill" data-mood-select="moody" style="--pill-color:#474D6B" aria-pressed="false">
+            <span class="cl-mood-pill-dot"></span>微醺 Moody
+          </button><button type="button" class="cl-mood-pill" data-mood-select="free" style="--pill-color:#944563" aria-pressed="false">
+            <span class="cl-mood-pill-dot"></span>自由 Free
+          </button>
+          </div>
+          <div class="cl-mood-specs">
+            <div class="cl-mood-swatches-row" id="cl-mood-swatches"></div>
+            <div class="cl-mood-metrics">
+              <div>
+                <div class="cl-mood-metric-label">綻放節奏</div>
+                <div class="cl-mood-metric-bar"><span id="cl-mood-pace-bar" style="width:45%"></span></div>
+              </div>
+              <div>
+                <div class="cl-mood-metric-label">顏料濃淡</div>
+                <div class="cl-mood-metric-bar"><span id="cl-mood-soft-bar" style="width:72%"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cl-mood-stage">
+          <canvas id="cl-mood-canvas" aria-label="Mood palette live watercolor preview"></canvas>
+          <div class="cl-mood-stage-caption">
+            <span id="cl-mood-caption">Calm · Moon Vase</span>
+            <span>SwiftUI Canvas</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEAT 6: Quiet Editorial Typographic Breath -->
+  <section class="cl-pull">
+    <div class="cl-pull-inner" data-reveal>
+      <p class="cl-pull-quote">沒有帳號打擾，沒有喧囂，只有色彩慢慢<em>綻放。</em></p>
+      <p class="cl-pull-sub">為五分鐘的安靜喘息而生——沒有註冊門檻、沒有廣告打擾，也沒有冗餘介面與畫布爭搶注意力。</p>
+    </div>
+  </section>
+
+  <!-- BEAT 7: Bento Feature Grid + Live 28-Artwork Shelf -->
+  <section class="cl-section cl-section--tinted" id="features">
+    <div class="cl-inner">
+      <div class="cl-center-head" data-reveal>
+        <p class="cl-eyebrow">為 iPhone、iPad、Mac 與 Vision Pro 精雕細琢</p>
+        <h2 class="cl-section-title">克制外觀之下，藏著順手細節。</h2>
+        <p class="cl-section-lede">日常短時間放鬆所需的一切功能都在手邊，不用時安靜隱去。</p>
+      </div>
+
+      <div class="cl-bento">
+        <article class="cl-bento-card cl-bento-card--full" data-reveal>
+          <div class="cl-shelf-head">
+            <div>
+              <h3>7 大主題畫冊 · 28 張內建結構化線稿</h3>
+              <p>涵蓋 Daily Bloom、植物圖鑑、舒適房間、小生靈、微縮世界、靜心紋樣與入門畫冊。點擊下方任意線稿，即可直接載入上方手機畫布試畫。</p>
+            </div>
+            <span class="cl-eyebrow" style="margin:0">點擊去試畫 ↑</span>
+          </div>
+          <div class="cl-shelf-strip">
+            <button type="button" class="cl-shelf-item" data-shelf-art="sample-bloom">
+            <div class="cl-shelf-thumb"><canvas aria-label="First Bloom"></canvas></div>
+            <div class="cl-shelf-meta"><strong>First Bloom</strong><span>Daily Bloom</span></div>
+          </button><button type="button" class="cl-shelf-item" data-shelf-art="morning-sprout">
+            <div class="cl-shelf-thumb"><canvas aria-label="Morning Sprout"></canvas></div>
+            <div class="cl-shelf-meta"><strong>Morning Sprout</strong><span>Daily Bloom</span></div>
+          </button><button type="button" class="cl-shelf-item" data-shelf-art="tea-corner">
+            <div class="cl-shelf-thumb"><canvas aria-label="Tea Corner"></canvas></div>
+            <div class="cl-shelf-meta"><strong>Tea Corner</strong><span>Cozy Rooms</span></div>
+          </button><button type="button" class="cl-shelf-item" data-shelf-art="sleepy-fox">
+            <div class="cl-shelf-thumb"><canvas aria-label="Sleepy Fox"></canvas></div>
+            <div class="cl-shelf-meta"><strong>Sleepy Fox</strong><span>Creatures</span></div>
+          </button><button type="button" class="cl-shelf-item" data-shelf-art="pocket-planet">
+            <div class="cl-shelf-thumb"><canvas aria-label="Pocket Planet"></canvas></div>
+            <div class="cl-shelf-meta"><strong>Pocket Planet</strong><span>Tiny Worlds</span></div>
+          </button><button type="button" class="cl-shelf-item" data-shelf-art="mandala-seed">
+            <div class="cl-shelf-thumb"><canvas aria-label="Mandala Seed"></canvas></div>
+            <div class="cl-shelf-meta"><strong>Mandala Seed</strong><span>Mindful Patterns</span></div>
+          </button>
+          </div>
+        </article>
+        <article class="cl-bento-card cl-bento-card--wide" data-reveal style="--stagger:0">
+          <div class="cl-bento-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+          <div>
+            <h3>色彩日記、MP4/GIF 縮時與畫框匯出</h3>
+            <p>本機自動儲存草稿並提供未儲存提醒。完成作品可匯出 MP4 縮時影片、GIF 動圖、畫框卡片、純淨列印、透明 PNG 以及網頁互動重播連結。</p>
+          </div>
+        </article><article class="cl-bento-card " data-reveal style="--stagger:1">
+          <div class="cl-bento-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+          <div>
+            <h3>4 種畫紙肌理與內建環境白噪音</h3>
+            <p>自由切換暖紋棉紙、冷壓水彩、亞麻紋理與順滑畫紙；內建細雨、暖調低頻與林間溪流程式化白噪音，可與系統音樂同時混音。</p>
+          </div>
+        </article><article class="cl-bento-card " data-reveal style="--stagger:2">
+          <div class="cl-bento-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
+          <div>
+            <h3>今日綻放 7 日儀式與桌面小工具</h3>
+            <p>透過每日推薦作品與 7 日連勝小圓點溫柔養成習慣；在主畫面或 Mac 桌面放置「今日綻放」與「本週作品」小工具。</p>
+          </div>
+        </article><article class="cl-bento-card cl-bento-card--wide" data-reveal style="--stagger:3">
+          <div class="cl-bento-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></div>
+          <div>
+            <h3>本機優先隱私與選用私有 iCloud 同步</h3>
+            <p>無需帳號、無廣告與追蹤。預設全部儲存在本機；開啟 iCloud 同步後，透過私有 CloudKit 在 iPhone、iPad、Mac 與 Apple Vision Pro 間無縫同步。</p>
+          </div>
+        </article><article class="cl-bento-card cl-bento-card--wide" data-reveal style="--stagger:4">
+          <div class="cl-bento-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg></div>
+          <div>
+            <h3>Apple Pencil 模式、縮放與未塗提示</h3>
+            <p>雙指向量縮放深入 14+ 精細分區，iPad 支援 Apple Pencil 防誤觸模式、放大鏡吸管取色與「高亮未塗區域」引導。</p>
+          </div>
+        </article><article class="cl-bento-card " data-reveal style="--stagger:5">
+          <div class="cl-bento-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></div>
+          <div>
+            <h3>自適應日間與深色畫室棉紙</h3>
+            <p>順滑跟隨系統深淺色切換——白日是溫潤米白棉紙，夜晚切換柔和低眩光深灰炭紙，護眼安心。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEAT 8: Clean Accordion FAQ + Final Transformation CTA -->
+  <section class="cl-section" id="faq">
+    <div class="cl-inner">
+      <div class="cl-center-head" data-reveal>
+        <p class="cl-eyebrow">常見問題</p>
+        <h2 class="cl-section-title">開始前你可能想了解的事。</h2>
+      </div>
+      <div class="cl-faq-grid">
+        <details class="cl-faq-item" data-reveal style="--stagger:0" open>
+          <summary>「長按綻色」和普通一鍵填色有什麼不同？<span class="cl-faq-plus" aria-hidden="true"></span></summary>
+          <p class="cl-faq-answer">普通填色是生硬的純色瞬間鋪滿；「長按綻色」會從指尖落點生長出柔和的徑向水彩暈染——輕按是一抹淡彩，長按則逐漸鋪滿並呈現通透層次，且全程自動裁切在線稿邊界之內。</p>
+        </details><details class="cl-faq-item" data-reveal style="--stagger:1">
+          <summary>可以匯入我自己的線稿或插畫嗎？<span class="cl-faq-plus" aria-hidden="true"></span></summary>
+          <p class="cl-faq-answer">可以。ChromaLilt 支援從裝置直接匯入 SVG、PNG 與 JPG。匯入 SVG 時閉合形狀會自動識別為獨立可填區域；PNG/JPG 線稿提供首屏並排對照預覽，可即時調節線條粗細與背景淨化。</p>
+        </details><details class="cl-faq-item" data-reveal style="--stagger:2">
+          <summary>MP4/GIF 縮時匯出、PNG 成品與重播連結怎麼用？<span class="cl-faq-plus" aria-hidden="true"></span></summary>
+          <p class="cl-faq-answer">在色彩日記中打開任意作品，即可選擇畫框卡片、純淨列印或透明 PNG 匯出，生成帶畫紙紋理的 MP4 縮時影片與 GIF 動圖，或分享無需安裝 App 的網頁重播連結。</p>
+        </details><details class="cl-faq-item" data-reveal style="--stagger:3">
+          <summary>是否支援畫紙紋理、環境白噪音與 Apple Pencil？<span class="cl-faq-plus" aria-hidden="true"></span></summary>
+          <p class="cl-faq-answer">支援。內建 4 種畫紙肌理（暖紋、冷壓、亞麻、順滑），3 種程式化環境音（細雨、暖調、林間溪流），並提供 Apple Pencil 防誤觸模式、放大鏡吸管與未塗區域高亮功能。</p>
+        </details><details class="cl-faq-item" data-reveal style="--stagger:4">
+          <summary>需要註冊帳號嗎？iCloud 同步安全嗎？<span class="cl-faq-plus" aria-hidden="true"></span></summary>
+          <p class="cl-faq-answer">完全不需要帳號，無廣告與追蹤，日常著色可純離線運作。開啟選用的 iCloud 同步後，進度、匯入線稿、收藏、自訂色票與打卡紀錄會透過 Apple 私有 CloudKit 與鍵值儲存同步，開發者無法讀取。</p>
+        </details><details class="cl-faq-item" data-reveal style="--stagger:5">
+          <summary>支援哪些 Apple 裝置與桌面小工具？<span class="cl-faq-plus" aria-hidden="true"></span></summary>
+          <p class="cl-faq-answer">ChromaLilt 使用 SwiftUI 原生打造，全面支援 iPhone、iPad、Mac 與 Apple Vision Pro，並提供「今日綻放」與「本週作品」桌面 WidgetKit 小工具。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cl-final-wrap">
+    <div class="cl-final" data-reveal>
+      <picture class="cl-icon-picture"><source srcset="/images/app-icon-dark.png" media="(prefers-color-scheme: dark)"><img class="cl-final-icon" src="/images/app-icon.png" alt="ChromaLilt icon"></picture>
+      <h2>隨時停下來，讓一頁色彩在指尖慢慢盛開。</h2>
+      <p>前往 App Store 下載 ChromaLilt——28 張結構化線稿、線稿匯入、細雨白噪音、桌面小工具與長按綻色體驗已就緒。</p>
+      <div class="cl-final-actions">
+        <a class="cl-btn cl-btn--accent" href="https://apps.apple.com/app/id6775740156">
+          <img class="cl-store-icon" src="/images/app-store-icon.svg" alt="App Store">
+          前往 App Store 下載
+        </a>
+        <a class="cl-btn" href="/zh-Hant/help">說明</a>
+      </div>
+      <p class="cl-final-note">無需帳號 · 選用私有 iCloud 同步 · iPhone / iPad / Mac / Apple Vision Pro</p>
+    </div>
+  </section>
+</main>
+  <footer class="cl-footer">
+  <div class="cl-footer-inner">
+    <div class="cl-footer-brand">
+      <a class="cl-brand" href="/zh-Hant/">
+        <picture class="cl-icon-picture"><source srcset="/images/app-icon-dark.png" media="(prefers-color-scheme: dark)"><img src="/images/app-icon.png" alt="ChromaLilt"></picture>
+        <span>ChromaLilt</span>
+      </a>
+      <p>ChromaLilt — 會綻放的安靜著色。</p>
+    </div>
+    <nav class="cl-footer-links" aria-label="Footer">
+      <a href="/zh-Hant/">首頁</a>
+      <a href="/zh-Hant/help">說明</a>
+      <a href="/zh-Hant/support">支援</a>
+      <a href="/zh-Hant/privacy-policy">隱私</a>
+      <a href="https://apps.apple.com/app/id6775740156">App Store</a>
+    </nav>
+  </div>
+  <div class="cl-footer-locales">
+    <span>© 2026 ChromaLilt</span>
+    <div class="cl-locale-list"><a href="/en-US/">English</a><a href="/zh-Hans/">简体中文</a><a href="/zh-Hant/" aria-current="true">繁體中文</a><a href="/ja/">日本語</a><a href="/ko/">한국어</a><a href="/de-DE/">Deutsch</a><a href="/fr-FR/">Français</a><a href="/es-ES/">Español</a></div>
+  </div>
+</footer>
+  <script src="/js/artworks.js" defer></script>
+  <script src="/js/site.js" defer></script>
 </body>
 </html>
