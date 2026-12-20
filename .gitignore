@@ -1,4 +1,5 @@
 .DS_Store
 *.pyc
 __pycache__/
-build_site.py
+.wrangler/
+node_modules/
