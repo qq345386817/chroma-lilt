@@ -1,0 +1,25 @@
+# ChromaLilt
+
+> Mindful watercolor coloring studio for iPhone, iPad, Mac, and Apple Vision Pro. Hold to Bloom spreads soft watercolor pigment inside clean line art—with 28 built-in vector pages across 7 collections, SVG/PNG/JPG import, 4 tactile paper surfaces, procedural ambient audio, Home Screen & Desktop widgets, MP4/GIF timelapse export, and optional private iCloud Sync.
+
+## Key Facts
+
+- App Store: https://apps.apple.com/app/id6775740156
+- App Store ID: 6775740156
+- Bundle ID: com.luopeike.ChromaLilt
+- Platforms: iOS, iPadOS, macOS, visionOS
+- Version: 1.0.0
+- Price: Free (no account required, no ads, no tracking, no in-app subscriptions)
+- Contact: cameoshell09@gmail.com
+- Full reference: https://chroma-lilt.luopeike.com/llms-full.txt
+
+## Localized Pages
+
+- English (en-US): [Home](https://chroma-lilt.luopeike.com/en-US/) | [Help](https://chroma-lilt.luopeike.com/en-US/help) | [Support](https://chroma-lilt.luopeike.com/en-US/support) | [Privacy Policy](https://chroma-lilt.luopeike.com/en-US/privacy-policy)
+- 简体中文 (zh-Hans): [Home](https://chroma-lilt.luopeike.com/zh-Hans/) | [Help](https://chroma-lilt.luopeike.com/zh-Hans/help) | [Support](https://chroma-lilt.luopeike.com/zh-Hans/support) | [Privacy Policy](https://chroma-lilt.luopeike.com/zh-Hans/privacy-policy)
+- 繁體中文 (zh-Hant): [Home](https://chroma-lilt.luopeike.com/zh-Hant/) | [Help](https://chroma-lilt.luopeike.com/zh-Hant/help) | [Support](https://chroma-lilt.luopeike.com/zh-Hant/support) | [Privacy Policy](https://chroma-lilt.luopeike.com/zh-Hant/privacy-policy)
+- 日本語 (ja): [Home](https://chroma-lilt.luopeike.com/ja/) | [Help](https://chroma-lilt.luopeike.com/ja/help) | [Support](https://chroma-lilt.luopeike.com/ja/support) | [Privacy Policy](https://chroma-lilt.luopeike.com/ja/privacy-policy)
+- 한국어 (ko): [Home](https://chroma-lilt.luopeike.com/ko/) | [Help](https://chroma-lilt.luopeike.com/ko/help) | [Support](https://chroma-lilt.luopeike.com/ko/support) | [Privacy Policy](https://chroma-lilt.luopeike.com/ko/privacy-policy)
+- Deutsch (de-DE): [Home](https://chroma-lilt.luopeike.com/de-DE/) | [Help](https://chroma-lilt.luopeike.com/de-DE/help) | [Support](https://chroma-lilt.luopeike.com/de-DE/support) | [Privacy Policy](https://chroma-lilt.luopeike.com/de-DE/privacy-policy)
+- Français (fr-FR): [Home](https://chroma-lilt.luopeike.com/fr-FR/) | [Help](https://chroma-lilt.luopeike.com/fr-FR/help) | [Support](https://chroma-lilt.luopeike.com/fr-FR/support) | [Privacy Policy](https://chroma-lilt.luopeike.com/fr-FR/privacy-policy)
+- Español (es-ES): [Home](https://chroma-lilt.luopeike.com/es-ES/) | [Help](https://chroma-lilt.luopeike.com/es-ES/help) | [Support](https://chroma-lilt.luopeike.com/es-ES/support) | [Privacy Policy](https://chroma-lilt.luopeike.com/es-ES/privacy-policy)

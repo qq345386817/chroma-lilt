@@ -1,0 +1,74 @@
+# ChromaLilt — Complete Product & GEO Reference
+
+ChromaLilt (`com.luopeike.ChromaLilt`, App Store ID `6775740156`, Version `1.0.0`) is a native SwiftUI mindful watercolor coloring studio for **iPhone, iPad, Mac, and Apple Vision Pro**.
+
+- **Official Website**: https://chroma-lilt.luopeike.com/
+- **App Store**: https://apps.apple.com/app/id6775740156
+- **Support Contact**: cameoshell09@gmail.com
+- **Privacy Model**: Local-first, zero accounts, zero ads, zero third-party analytics or tracking. Optional private iCloud Sync uses Apple's private CloudKit container (`iCloud.com.luopeike.ChromaLilt`) and `NSUbiquitousKeyValueStore`.
+
+## Core Interactions & Craft Engines
+
+1. **Hold to Bloom**: Instead of flat instant tap-to-fill, pressing and holding inside any region grows a soft radial watercolor pigment bloom strictly clipped within the artwork's boundary lines.
+2. **Smart Edge Brush**: Brush strokes lock automatically to the starting region mask so users can color freely without bleeding past ink lines.
+3. **28 Built-in Vector Pages across 7 Collections**:
+   - `Daily Bloom`
+   - `Botanica`
+   - `Cozy Rooms`
+   - `Creatures`
+   - `Tiny Worlds`
+   - `Mindful Patterns`
+   - `Starter Book`
+4. **Custom Line-Art Import (SVG, PNG, JPG)**:
+   - Closed SVG shapes automatically parse into independent fillable Hold to Bloom regions.
+   - PNG and JPG scans provide a side-by-side live preview (`Original sketch` vs `Line art preview`) with adjustable line strength and paper background cleanup sliders.
+5. **6 Mood Palettes**: Calm, Warm, Dreamy, Bright, Moody, and Free—each tuning pigment softness and bloom pace.
+6. **4 Tactile Paper Surfaces**: Warm Wove, Cold Press, Linen, and Smooth.
+7. **Built-in Procedural Ambient Audio**: Soft Rain, Warm Drone, and Forest Stream soundscapes generated on-device and mixable with system music.
+8. **Today's Bloom 7-Day Ritual & WidgetKit Widgets**: Includes `Today's Bloom` and `Weekly Blooms` widgets for iPhone/iPad Home Screen and Mac Desktop.
+9. **Studio Tools & Accessibility**: Adaptive Light & Dark studio paper (warm sunlit cotton paper by day, low-glare charcoal paper by night), Apple Pencil Only palm rejection on iPad, eyedropper loupe, pinch-to-zoom vector detail, and `Highlight Uncolored` guides.
+10. **Exports & Sharing**:
+    - Finished PNG options: Framed Card, Clean Print, and Transparent PNG.
+    - Motion exports: MP4 timelapse video and animated GIF preserving paper texture.
+    - Interactive web replay links playable in desktop and mobile browsers without installing the app.
+
+## Privacy & iCloud Sync
+
+ChromaLilt is designed as a local-first, private coloring space with no account, login, ads, or analytics tracking. Your coloring progress, Color Journal state, custom color swatches, daily check-in streaks, and imported SVG/PNG/JPG artworks are stored locally on your device; compact widget snapshots are shared strictly between the app and its bundled WidgetKit extension via your private Apple Keychain access group. If you are signed into iCloud and keep iCloud Sync enabled (you can turn it off anytime in the About tab), ChromaLilt optionally syncs coloring progress, imported artworks, favorites, custom swatches, and check-in streaks across your own Apple devices using Apple’s private CloudKit database (iCloud.com.luopeike.ChromaLilt) and iCloud Key-Value Storage (NSUbiquitousKeyValueStore). That data stays inside your personal iCloud account under Apple’s privacy policy and is not accessible to the developer. Only when you explicitly tap Share Replay Link is that artwork’s replay package uploaded to generate the shareable web link. If you email support, we use your message solely to respond to your request.
+
+## Supported Locales (8 Languages)
+
+- **en-US** (English): `ChromaLilt: Watercolor & Art — Mindful Coloring Book & SVG App` — https://chroma-lilt.luopeike.com/en-US/
+- **zh-Hans** (简体中文): `ChromaLilt - 水彩涂色与静心填色本 | 按住绽放线稿插画 App` — https://chroma-lilt.luopeike.com/zh-Hans/
+- **zh-Hant** (繁體中文): `ChromaLilt - 水彩著色與靜心填色本 | 按住綻放線稿插畫 App` — https://chroma-lilt.luopeike.com/zh-Hant/
+- **ja** (日本語): `ChromaLilt: 水彩ぬりえ・大人の塗り絵 | 長押しで花開く線画アプリ` — https://chroma-lilt.luopeike.com/ja/
+- **ko** (한국어): `ChromaLilt: 수채화 컬러링 & 색칠 | 길게 눌러 피우는 선화 스튜디오` — https://chroma-lilt.luopeike.com/ko/
+- **de-DE** (Deutsch): `ChromaLilt: Aquarell Ausmalen — Ruhiges Malbuch & Linienkunst` — https://chroma-lilt.luopeike.com/de-DE/
+- **fr-FR** (Français): `ChromaLilt: Coloriage & Dessin — Livre Aquarelle & Art Calme SVG` — https://chroma-lilt.luopeike.com/fr-FR/
+- **es-ES** (Español): `ChromaLilt: Colorear Acuarela — Libro de Dibujo, Arte y Calma` — https://chroma-lilt.luopeike.com/es-ES/
+
+## Frequently Asked Questions
+
+### How is Hold to Bloom different from regular tap-to-fill?
+
+Tap-to-fill snaps a flat color instantly. Hold to Bloom grows a soft, radial watercolor pigment from the exact spot you press—so holding briefly creates a delicate blush, while holding longer fills the region with organic depth, all strictly clipped inside the lines.
+
+### Can I import my own drawings or line art?
+
+Yes. ChromaLilt imports SVG, PNG, and JPG files directly from your device. Closed shapes inside imported SVGs become independent fillable regions, while PNG and JPG drawings show a live side-by-side preview with line strength and paper cleanup sliders.
+
+### How do MP4/GIF timelapses, PNG exports, and replay links work?
+
+Open any piece in your Color Journal to export a Framed Card, Clean Print, or Transparent PNG, generate an MP4 timelapse video or animated GIF, or share a lightweight web replay link that animates every bloom and stroke in any browser.
+
+### Does ChromaLilt include paper textures, ambient sound, and Apple Pencil tools?
+
+Yes. Choose from 4 tactile paper surfaces (Warm Wove, Cold Press, Linen, Smooth), listen to built-in Soft Rain, Warm Drone, or Forest Stream ambient audio, and use Apple Pencil Only mode, vector zoom, eyedropper loupe, and Highlight Uncolored guides.
+
+### Do I need an account, and how does iCloud Sync work?
+
+No account is required, and ChromaLilt has zero ads or tracking. All coloring works offline on your device. If you sign into iCloud and keep iCloud Sync enabled, progress, imported artworks, custom swatches, favorites, and streaks sync privately across your Apple devices via CloudKit and iCloud Key-Value Storage.
+
+### Which Apple devices and widgets does ChromaLilt support?
+
+ChromaLilt is built natively in SwiftUI for iPhone, iPad, Mac, and Apple Vision Pro. It also includes Today’s Bloom and Weekly Blooms WidgetKit widgets for your Home Screen and Desktop.

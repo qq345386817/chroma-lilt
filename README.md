@@ -1,6 +1,6 @@
-# ChromaLilt web
+# ChromaLilt Web
 
-Static marketing, help, support, and privacy pages for ChromaLilt.
+Static marketing, help, support, and privacy pages for ChromaLilt (iPhone, iPad, Mac, and Apple Vision Pro).
 
 Production domain: `https://chroma-lilt.luopeike.com`
 
@@ -10,7 +10,7 @@ Production domain: `https://chroma-lilt.luopeike.com`
 python3 scripts/build_site.py
 ```
 
-The generator writes localized pages under:
+The generator writes localized static HTML files under:
 
 - `en-US/`
 - `zh-Hans/`
@@ -21,4 +21,9 @@ The generator writes localized pages under:
 - `fr-FR/`
 - `es-ES/`
 
-Root pages redirect to the English version while localized pages carry canonical and `hreflang` metadata for search engines.
+## SEO & GEO Conventions
+
+- Cloudflare Pages serves extensionless pretty URLs (`/<locale>/`, `/<locale>/help`, `/<locale>/support`, `/<locale>/privacy-policy`) with HTTP `200`, and `308`-redirects `.html` paths. All canonicals, `hreflang`, `og:url`, internal links, JSON-LD, and `sitemap.xml` entries strictly use clean URLs.
+- Root pages (`index.html`, `help.html`, `support.html`, `privacy-policy.html`) provide language detection without `<meta http-equiv="refresh">`, plus a full semantic `<h1>` fallback linking directly to all 8 localized editions.
+- `sitemap.xml` lists all 32 canonical localized URLs with `xhtml:link` alternate references.
+- `llms.txt` and `llms-full.txt` provide concise and full machine-readable summaries for generative search and LLM crawlers.
