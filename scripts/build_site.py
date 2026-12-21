@@ -13,6 +13,7 @@ from locales_extra import EXTRA_COPY
 ROOT = Path(__file__).resolve().parents[1]
 BASE_URL = "https://chroma-lilt.luopeike.com"
 APP_STORE_URL = "https://apps.apple.com/app/id6775740156"
+INDEXNOW_KEY = "75d509198323dfd0d6f9d73ed4a84249"
 
 LOCALES = [
     ("en-US", "en", "English"),
@@ -1316,6 +1317,7 @@ ChromaLilt (`com.luopeike.ChromaLilt`, App Store ID `6775740156`, Version `1.0.0
 
 def write_static_files() -> None:
     (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}/sitemap.xml\n", encoding="utf-8")
+    (ROOT / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY, encoding="utf-8")
     today = date.today().isoformat()
     sitemap_lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
